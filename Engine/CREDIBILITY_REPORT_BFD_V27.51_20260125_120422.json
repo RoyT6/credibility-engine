@@ -1,0 +1,375 @@
+{
+  "timestamp": "2026-01-25T12:04:22.606082",
+  "database_file": "C:\\Users\\RoyT6\\Downloads\\BFD_V27.51.parquet",
+  "database_version": "27.51",
+  "file_metrics": {
+    "file_size_gb": 4.046998210251331,
+    "file_size_mb": 4144.126167297363,
+    "num_rows": 765824,
+    "num_columns": 2267,
+    "compression": "SNAPPY",
+    "bytes_per_row": 5674.1904667390945,
+    "num_row_groups": 1,
+    "avg_row_group_size_mb": 4248.618206977844,
+    "created_by": "parquet-cpp-arrow version 23.0.0"
+  },
+  "schema_score": 96.66666666666667,
+  "schema_tests": [
+    {
+      "name": "Required Columns",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "missing": []
+      }
+    },
+    {
+      "name": "Studio Columns",
+      "passed": false,
+      "score": 80.0,
+      "details": {
+        "found": 4,
+        "expected": 5
+      }
+    },
+    {
+      "name": "Abstract Signals",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "count": 20
+      }
+    },
+    {
+      "name": "Views Columns",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "count": 1806
+      }
+    },
+    {
+      "name": "Title Type Validation",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "valid_types": [
+          "film",
+          "tv_show"
+        ],
+        "invalid": []
+      }
+    },
+    {
+      "name": "Date Aberrations",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "aberrations": 0
+      }
+    }
+  ],
+  "common_sense_score": 86.16,
+  "common_sense_tests": [
+    {
+      "test_name": "IMDB ID Format Validation",
+      "passed": "True",
+      "score": 100.0,
+      "details": {
+        "valid_count": 764813,
+        "total_with_id": 764819,
+        "valid_rate": 1.0,
+        "invalid_examples": [
+          "tt125356",
+          "tt563533",
+          "tt535255",
+          "tt768768",
+          "tt845375"
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "IMDB Cross-Reference Match",
+      "passed": true,
+      "score": 86.91,
+      "details": {
+        "matched_count": 166,
+        "reference_count": 191,
+        "match_rate": 0.8691,
+        "missing_examples": [
+          "The Walking Dead",
+          "House",
+          "Fargo",
+          "The Wire",
+          "Band of Brothers",
+          "MAS*H",
+          "Outlander",
+          "Black Mirror",
+          "House of Cards",
+          "Sherlock"
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Title Consistency",
+      "passed": "True",
+      "score": 99.97,
+      "details": {
+        "empty_titles": 2,
+        "very_short_titles": 195,
+        "very_long_titles": 23,
+        "issue_rate": 0.0003
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Year Plausibility",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "total_with_year": 711395,
+        "invalid_count": 11,
+        "invalid_rate": 0.0,
+        "invalid_examples": [
+          2030.0,
+          2030.0,
+          2029.0,
+          2030.0,
+          2032.0,
+          2030.0,
+          2029.0,
+          2029.0,
+          2045.0,
+          2029.0
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Rating Sanity",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "total_with_rating": 97833,
+        "invalid_count": 0,
+        "invalid_rate": 0.0,
+        "unique_ratings": 91,
+        "suspicious_pattern": false,
+        "rating_range": [
+          1.0,
+          10.0
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "View Count Distribution",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "view_column": "views_h1_2023_ar",
+        "total_records": 712572,
+        "mean_views": 125176.4,
+        "std_views": 92794.94,
+        "outlier_count": 8480,
+        "outlier_rate": 0.0119,
+        "negative_count": 0,
+        "coefficient_of_variation": 0.7413
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Genre Coverage",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "expected_genres": [
+          "horror",
+          "animation",
+          "romance",
+          "sci-fi",
+          "documentary",
+          "comedy",
+          "thriller",
+          "action",
+          "crime",
+          "drama"
+        ],
+        "found_genres": [
+          "horror",
+          "animation",
+          "romance",
+          "sci-fi",
+          "comedy",
+          "thriller",
+          "drama",
+          "action",
+          "crime",
+          "documentary"
+        ],
+        "missing_genres": [],
+        "coverage_rate": 1.0,
+        "total_unique_genres": 1395
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Data Completeness",
+      "passed": "True",
+      "score": 94.68,
+      "details": {
+        "column_completeness": {
+          "title": 1.0,
+          "imdb_id": 0.9987,
+          "title_type": 1.0,
+          "start_year": 0.9289,
+          "genres": 0.8066
+        },
+        "average_completeness": 0.9468,
+        "low_completeness_columns": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Random Sample IMDB Validation",
+      "passed": false,
+      "score": 0.0,
+      "details": {
+        "sample_size": 100,
+        "matched_correctly": 0,
+        "match_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "recommendations": [
+        "Review title/year data accuracy",
+        "Cross-reference with IMDB data source"
+      ],
+      "severity": "warning"
+    },
+    {
+      "test_name": "Sinewave Pattern Detection",
+      "passed": false,
+      "score": 80,
+      "details": {
+        "columns_analyzed": [
+          "imdb_score",
+          "imdb_vote_count",
+          "tmdb_score"
+        ],
+        "sinewave_detections": [
+          {
+            "column": "imdb_vote_count",
+            "suspicious_peaks": 192,
+            "max_power": 0.979173120309298
+          }
+        ],
+        "synthetic_data_risk": "HIGH"
+      },
+      "recommendations": [
+        "Investigate potential synthetic/fake data generation",
+        "Suspicious periodic patterns found in: ['imdb_vote_count']"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Ablation Analysis",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "checks_run": 4,
+        "checks_passed": 4,
+        "issues_found": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Aberration Detection",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "checks_run": 7,
+        "aberrations_found": 0,
+        "critical_aberrations": 0,
+        "warning_aberrations": 0,
+        "aberration_details": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    }
+  ],
+  "parquet_alarm_status": "CRITICAL",
+  "parquet_alarms": [
+    {
+      "level": "CRITICAL",
+      "category": "ROW_COUNT",
+      "message": "ROWS DECREASED by 36 (0.00%)",
+      "previous_value": "765,860 rows",
+      "current_value": "765,824 rows",
+      "action": "CRITICAL: Investigate data loss immediately"
+    }
+  ],
+  "parquet_metrics": {
+    "compression": "SNAPPY",
+    "bytes_per_row": 5674.1904667390945,
+    "compression_ratio": 1.0,
+    "expected_bytes_per_row": 4500,
+    "thresholds": {
+      "SIZE_INCREASE_CRITICAL": 0.2,
+      "SIZE_INCREASE_WARNING": 0.1,
+      "SIZE_DECREASE_INFO": -0.25,
+      "BYTES_PER_ROW_CHANGE_CRITICAL": 0.25,
+      "BYTES_PER_ROW_CHANGE_WARNING": 0.15,
+      "BYTES_PER_ROW_MIN": 2000,
+      "BYTES_PER_ROW_MAX": 20000,
+      "BYTES_PER_ROW_EXPECTED": 4500,
+      "ROW_GROUP_SIZE_MIN_MB": 50,
+      "ROW_GROUP_SIZE_OPTIMAL_MIN_MB": 128,
+      "ROW_GROUP_SIZE_OPTIMAL_MAX_MB": 1024,
+      "COMPRESSION_RATIO_POOR": 0.5,
+      "COMPRESSION_RATIO_EXPECTED": 0.25,
+      "COMPRESSION_RATIO_SUSPICIOUS": 0.05,
+      "COLUMN_COUNT_CHANGE_WARNING": 50
+    }
+  },
+  "previous_comparison": {
+    "previous_file": "BFD_V27.50.parquet",
+    "previous_size_gb": 4.047114598564804,
+    "previous_rows": 765860,
+    "previous_columns": 2267,
+    "previous_compression": "SNAPPY",
+    "previous_bytes_per_row": 5674.086923197451,
+    "size_change_pct": -0.002875834391088032,
+    "row_change": -36,
+    "column_change": 0
+  },
+  "combined_score": 86.08,
+  "status": "CRITICAL - INVESTIGATE IMMEDIATELY",
+  "summary": "GOOD: Database is reliable with minor areas for improvement.",
+  "actionable_items": [
+    {
+      "source": "Parquet Alarm",
+      "severity": "CRITICAL",
+      "category": "ROW_COUNT",
+      "message": "ROWS DECREASED by 36 (0.00%)",
+      "action": "CRITICAL: Investigate data loss immediately"
+    },
+    {
+      "source": "Schema Test",
+      "severity": "WARNING",
+      "category": "Studio Columns",
+      "message": "Studio Columns failed with score 80/100",
+      "action": "Review studio columns"
+    }
+  ]
+}

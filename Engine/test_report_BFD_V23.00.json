@@ -1,0 +1,283 @@
+{
+  "timestamp": "2026-01-19T15:27:55.416247",
+  "database_version": "23.00",
+  "database_file": "C:\\Users\\RoyT6\\Downloads\\BFD_V23.00.parquet",
+  "total_records": 765860,
+  "tests_run": 12,
+  "tests_passed": 9,
+  "tests_failed": 3,
+  "overall_score": 82.86,
+  "summary": "GOOD: Database is generally reliable but has some areas for improvement.",
+  "test_results": [
+    {
+      "test_name": "IMDB ID Format Validation",
+      "passed": true,
+      "score": 99.88,
+      "details": {
+        "valid_count": 764849,
+        "total_with_id": 765757,
+        "valid_rate": 0.9988,
+        "invalid_examples": [
+          "tt125356",
+          "tt563533",
+          "tt535255",
+          "tt768768",
+          "tt845375"
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "IMDB Cross-Reference Match",
+      "passed": true,
+      "score": 86.91,
+      "details": {
+        "matched_count": 166,
+        "reference_count": 191,
+        "match_rate": 0.8691,
+        "missing_examples": [
+          "Community",
+          "Band of Brothers",
+          "House",
+          "Supernatural",
+          "The Flash",
+          "Spartacus",
+          "Battlestar Galactica",
+          "Fargo",
+          "Black Mirror",
+          "Buffy the Vampire Slayer"
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Title Consistency",
+      "passed": true,
+      "score": 99.97,
+      "details": {
+        "empty_titles": 0,
+        "very_short_titles": 195,
+        "very_long_titles": 23,
+        "issue_rate": 0.0003
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Year Plausibility",
+      "passed": true,
+      "score": 99.08,
+      "details": {
+        "total_with_year": 711365,
+        "invalid_count": 6518,
+        "invalid_rate": 0.0092,
+        "invalid_examples": [
+          3290.0,
+          3291.0,
+          3292.0,
+          3293.0,
+          3294.0,
+          3295.0,
+          3296.0,
+          3297.0,
+          3298.0,
+          3299.0
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Rating Sanity",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "total_with_rating": 97838,
+        "invalid_count": 0,
+        "invalid_rate": 0.0,
+        "unique_ratings": 91,
+        "suspicious_pattern": false,
+        "rating_range": [
+          1.0,
+          10.0
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "View Count Distribution",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "info": "Column netflix_hours_viewed has no numeric data"
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Genre Coverage",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "expected_genres": [
+          "thriller",
+          "documentary",
+          "action",
+          "sci-fi",
+          "crime",
+          "drama",
+          "animation",
+          "horror",
+          "comedy",
+          "romance"
+        ],
+        "found_genres": [
+          "thriller",
+          "documentary",
+          "action",
+          "crime",
+          "sci-fi",
+          "drama",
+          "animation",
+          "horror",
+          "comedy",
+          "romance"
+        ],
+        "missing_genres": [],
+        "coverage_rate": 1.0,
+        "total_unique_genres": 1396
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Data Completeness",
+      "passed": true,
+      "score": 98.57,
+      "details": {
+        "column_completeness": {
+          "title": 1.0,
+          "imdb_id": 0.9999,
+          "title_type": 1.0,
+          "start_year": 0.9288,
+          "genres": 1.0
+        },
+        "average_completeness": 0.9857,
+        "low_completeness_columns": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Random Sample IMDB Validation",
+      "passed": false,
+      "score": 0.0,
+      "details": {
+        "sample_size": 100,
+        "matched_correctly": 0,
+        "match_rate": 0.0,
+        "mismatch_examples": []
+      },
+      "recommendations": [
+        "Review title/year data accuracy",
+        "Cross-reference with IMDB data source"
+      ],
+      "severity": "warning"
+    },
+    {
+      "test_name": "Sinewave Pattern Detection",
+      "passed": false,
+      "score": 80,
+      "details": {
+        "columns_analyzed": [
+          "imdb_score",
+          "imdb_vote_count",
+          "tmdb_score"
+        ],
+        "sinewave_detections": [
+          {
+            "column": "imdb_vote_count",
+            "suspicious_peaks": 200,
+            "max_power": 0.9726892885916913
+          }
+        ],
+        "synthetic_data_risk": "HIGH"
+      },
+      "recommendations": [
+        "Investigate potential synthetic/fake data generation",
+        "Suspicious periodic patterns found in: ['imdb_vote_count']"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Ablation Analysis",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "checks_run": 4,
+        "checks_passed": 4,
+        "issues_found": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Aberration Detection",
+      "passed": false,
+      "score": 75,
+      "details": {
+        "checks_run": 7,
+        "aberrations_found": 1,
+        "critical_aberrations": 1,
+        "warning_aberrations": 0,
+        "aberration_details": [
+          {
+            "type": "Logical Contradiction",
+            "field": "start_year/end_year",
+            "issue": "1769 records where end_year < start_year",
+            "severity": "critical"
+          }
+        ]
+      },
+      "recommendations": [
+        "1769 records where end_year < start_year"
+      ],
+      "severity": "critical"
+    }
+  ],
+  "actionable_items": [
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Review title/year data accuracy",
+      "score_impact": 10.0
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Cross-reference with IMDB data source",
+      "score_impact": 10.0
+    },
+    {
+      "test": "Sinewave Pattern Detection",
+      "severity": "critical",
+      "action": "Investigate potential synthetic/fake data generation",
+      "score_impact": 2.0
+    },
+    {
+      "test": "Sinewave Pattern Detection",
+      "severity": "critical",
+      "action": "Suspicious periodic patterns found in: ['imdb_vote_count']",
+      "score_impact": 2.0
+    },
+    {
+      "test": "Aberration Detection",
+      "severity": "critical",
+      "action": "1769 records where end_year < start_year",
+      "score_impact": 2.0
+    }
+  ]
+}

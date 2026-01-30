@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-01-21T19:49:53.861271",
+  "databases_tested": 1,
+  "reports": [
+    {
+      "file": "C:\\Users\\RoyT6\\Downloads\\Views TRaining Data\\flixpatrol_views_COMPLETE_SCHEMA_V25.parquet",
+      "version": "unknown",
+      "score": 82.46,
+      "passed": 10,
+      "failed": 2,
+      "actionable_items": [
+        {
+          "test": "Random Sample IMDB Validation",
+          "severity": "warning",
+          "action": "Review title/year data accuracy",
+          "score_impact": 9.8
+        },
+        {
+          "test": "Random Sample IMDB Validation",
+          "severity": "warning",
+          "action": "Cross-reference with IMDB data source",
+          "score_impact": 9.8
+        },
+        {
+          "test": "Sinewave Pattern Detection",
+          "severity": "critical",
+          "action": "Investigate potential synthetic/fake data generation",
+          "score_impact": 2.0
+        },
+        {
+          "test": "Sinewave Pattern Detection",
+          "severity": "critical",
+          "action": "Suspicious periodic patterns found in: ['views_h1_2023_total']",
+          "score_impact": 2.0
+        }
+      ]
+    }
+  ],
+  "overall_health": "GOOD"
+}

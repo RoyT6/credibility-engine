@@ -1,0 +1,358 @@
+{
+  "timestamp": "2026-01-27T10:15:40.179707",
+  "version": "27.72",
+  "schema_type": "split",
+  "database_files": {
+    "meta": "/mnt/c/Users/RoyT6/Downloads/BFD_META_V27.72.parquet",
+    "ml": "/mnt/c/Users/RoyT6/Downloads/BFD_ML_V27.72.parquet",
+    "views": "/mnt/c/Users/RoyT6/Downloads/BFD_VIEWS_V27.72.parquet",
+    "talent": "/mnt/c/Users/RoyT6/Downloads/CREATIVE_TALENT_V27.66.parquet",
+    "seasons": "/mnt/c/Users/RoyT6/Downloads/SEASON_AGGREGATES_V27.66.parquet"
+  },
+  "row_counts": {
+    "meta": 514070,
+    "ml": 514070,
+    "views": 514070,
+    "talent": 74138,
+    "seasons": 149550
+  },
+  "column_counts": {
+    "meta": 1407,
+    "ml": 398,
+    "views": 493,
+    "talent": 7,
+    "seasons": 4
+  },
+  "test_results": {
+    "meta": {
+      "tests": [
+        {
+          "name": "META Required Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "missing": []
+          }
+        },
+        {
+          "name": "IMDB ID Format",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "valid_pct": 100.0,
+            "sample_size": 10000
+          }
+        },
+        {
+          "name": "Title Consistency",
+          "passed": "True",
+          "score": 99.97004299025424,
+          "details": {
+            "empty": 1,
+            "short": 153,
+            "long": 0
+          }
+        },
+        {
+          "name": "Year Plausibility",
+          "passed": "True",
+          "score": 99.99941642188807,
+          "details": {
+            "out_of_range": 3,
+            "total_with_year": 514070
+          }
+        },
+        {
+          "name": "Date Aberrations",
+          "passed": false,
+          "score": 76,
+          "details": {
+            "aberrations": 24
+          }
+        },
+        {
+          "name": "Genre Coverage",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "found": 8,
+            "expected": 8
+          }
+        },
+        {
+          "name": "Title Type Validation",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "types_found": [
+              "tv_show",
+              "film"
+            ],
+            "invalid": []
+          }
+        },
+        {
+          "name": "fc_uid Format",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "valid": 1000,
+            "sample": 1000
+          }
+        },
+        {
+          "name": "Row Count",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "actual": 514070,
+            "expected_min": 400000
+          }
+        },
+        {
+          "name": "Column Count",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "actual": 1407,
+            "expected_min": 1000
+          }
+        }
+      ],
+      "passed": 9,
+      "failed": 1,
+      "warnings": 0
+    },
+    "views": {
+      "tests": [
+        {
+          "name": "VIEWS Required Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "missing": []
+          }
+        },
+        {
+          "name": "Temporal Views Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "count": 300
+          }
+        },
+        {
+          "name": "22-Country Allocation",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "found": 21,
+            "expected": 21,
+            "countries": [
+              "no",
+              "fi",
+              "fr",
+              "jp",
+              "ca",
+              "au",
+              "se",
+              "ar",
+              "es",
+              "total"
+            ]
+          }
+        },
+        {
+          "name": "FlixPatrol/Netflix Columns",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "found": [
+              "flixpatrol_id",
+              "flixpatrol_points",
+              "netflix_hours_viewed",
+              "netflix_views"
+            ]
+          }
+        },
+        {
+          "name": "views_estimated Population",
+          "passed": "True",
+          "score": 100,
+          "details": {
+            "non_null": 418793,
+            "percentage": 81.47
+          }
+        },
+        {
+          "name": "No Negative Values",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "columns_with_negatives": 0
+          }
+        }
+      ],
+      "passed": 6,
+      "failed": 0,
+      "warnings": 0
+    },
+    "ml": {
+      "tests": [
+        {
+          "name": "ML Primary Key",
+          "passed": true,
+          "score": 100,
+          "details": {}
+        },
+        {
+          "name": "Lag Features",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "count": 184
+          }
+        },
+        {
+          "name": "Roll Features",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "count": 78
+          }
+        },
+        {
+          "name": "Row Count Match",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "ml_rows": 514070,
+            "meta_rows": 514070
+          }
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "warnings": 0
+    },
+    "join": {
+      "tests": [
+        {
+          "name": "META-ML Join",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "meta_unique": 514070,
+            "ml_unique": 514070,
+            "overlap": 514070
+          }
+        },
+        {
+          "name": "META-VIEWS Join",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "meta_unique": 514070,
+            "views_unique": 514070,
+            "overlap": 514070
+          }
+        },
+        {
+          "name": "SEASONS References Valid",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "season_unique": 149550,
+            "valid_refs": 149550
+          }
+        },
+        {
+          "name": "TALENT References Valid",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "talent_unique": 14611,
+            "valid_refs": 14611
+          }
+        }
+      ],
+      "passed": 4,
+      "failed": 0,
+      "warnings": 0
+    },
+    "talent": {
+      "tests": [
+        {
+          "name": "TALENT Required Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "missing": []
+          }
+        },
+        {
+          "name": "Credit Type Diversity",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "types": [
+              "directed by",
+              "created by",
+              "written by",
+              "produced by"
+            ]
+          }
+        },
+        {
+          "name": "Name Completeness",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "percentage": 100.0
+          }
+        }
+      ],
+      "passed": 3,
+      "failed": 0,
+      "warnings": 0
+    },
+    "seasons": {
+      "tests": [
+        {
+          "name": "SEASONS Required Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "missing": []
+          }
+        },
+        {
+          "name": "Season Number Range",
+          "passed": "True",
+          "score": 99.97860247408893,
+          "details": {
+            "out_of_range": 32
+          }
+        },
+        {
+          "name": "show_imdb_id Format",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "valid_pct": 100.0
+          }
+        }
+      ],
+      "passed": 3,
+      "failed": 0,
+      "warnings": 0
+    }
+  },
+  "summary": {
+    "passed": 29,
+    "failed": 1,
+    "warnings": 0,
+    "overall_score": 99.2,
+    "status": "V27.72 PARTIAL"
+  }
+}

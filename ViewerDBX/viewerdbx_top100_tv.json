@@ -1,0 +1,902 @@
+[
+  {
+    "rank": 1,
+    "title": "Man vs Baby",
+    "season": 1,
+    "imdb_id": "tt35047134",
+    "year": 2025,
+    "us_views_millions": 86.26,
+    "imdb_score": 6.5
+  },
+  {
+    "rank": 2,
+    "title": "Asterix & Obelix: The Big Fight",
+    "season": 1,
+    "imdb_id": "tt14164922",
+    "year": 2025,
+    "us_views_millions": 73.32,
+    "imdb_score": 7.9
+  },
+  {
+    "rank": 3,
+    "title": "Solo Leveling",
+    "season": 2,
+    "imdb_id": "tt21209876",
+    "year": 2025,
+    "us_views_millions": 72.58,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 4,
+    "title": "Solo Leveling",
+    "season": 1,
+    "imdb_id": "tt21209876",
+    "year": 2024,
+    "us_views_millions": 72.01,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 5,
+    "title": "Dandadan",
+    "season": 2,
+    "imdb_id": "tt30217403",
+    "year": 2025,
+    "us_views_millions": 71.54,
+    "imdb_score": 8.3
+  },
+  {
+    "rank": 6,
+    "title": "Lord of Mysteries",
+    "season": 1,
+    "imdb_id": "tt28618556",
+    "year": 2025,
+    "us_views_millions": 68.67,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 7,
+    "title": "Dandadan",
+    "season": 3,
+    "imdb_id": "tt30217403",
+    "year": 2026,
+    "us_views_millions": 67.81,
+    "imdb_score": 8.3
+  },
+  {
+    "rank": 8,
+    "title": "Gachiakuta",
+    "season": 1,
+    "imdb_id": "tt32612521",
+    "year": 2025,
+    "us_views_millions": 67.49,
+    "imdb_score": 8.0
+  },
+  {
+    "rank": 9,
+    "title": "Culinary Class Wars",
+    "season": 2,
+    "imdb_id": "tt33040785",
+    "year": 2025,
+    "us_views_millions": 67.04,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 10,
+    "title": "Culinary Class Wars",
+    "season": 1,
+    "imdb_id": "tt33040785",
+    "year": 2024,
+    "us_views_millions": 66.32,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 11,
+    "title": "X-Men '97",
+    "season": 3,
+    "imdb_id": "tt16026746",
+    "year": 2026,
+    "us_views_millions": 64.64,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 12,
+    "title": "Kaiju No. 8",
+    "season": 2,
+    "imdb_id": "tt21975436",
+    "year": 2025,
+    "us_views_millions": 64.14,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 13,
+    "title": "Dandadan",
+    "season": 1,
+    "imdb_id": "tt30217403",
+    "year": 2024,
+    "us_views_millions": 63.76,
+    "imdb_score": 8.3
+  },
+  {
+    "rank": 14,
+    "title": "X-Men '97",
+    "season": 2,
+    "imdb_id": "tt16026746",
+    "year": 2025,
+    "us_views_millions": 63.55,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 15,
+    "title": "Invincible",
+    "season": 5,
+    "imdb_id": "tt6741278",
+    "year": 2025,
+    "us_views_millions": 62.32,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 16,
+    "title": "Haunted Hotel",
+    "season": 1,
+    "imdb_id": "tt32499579",
+    "year": 2025,
+    "us_views_millions": 62.18,
+    "imdb_score": 7.7
+  },
+  {
+    "rank": 17,
+    "title": "X-Men '97",
+    "season": 1,
+    "imdb_id": "tt16026746",
+    "year": 2024,
+    "us_views_millions": 61.92,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 18,
+    "title": "Marvel Zombies",
+    "season": 1,
+    "imdb_id": "tt16027014",
+    "year": 2025,
+    "us_views_millions": 61.79,
+    "imdb_score": 7.0
+  },
+  {
+    "rank": 19,
+    "title": "Sakamoto Days",
+    "season": 1,
+    "imdb_id": "tt17069148",
+    "year": 2025,
+    "us_views_millions": 60.16,
+    "imdb_score": 7.5
+  },
+  {
+    "rank": 20,
+    "title": "Big Mouth",
+    "season": 8,
+    "imdb_id": "tt6524350",
+    "year": 2025,
+    "us_views_millions": 59.93,
+    "imdb_score": 7.8
+  },
+  {
+    "rank": 21,
+    "title": "Solar Opposites",
+    "season": 6,
+    "imdb_id": "tt8910922",
+    "year": 2025,
+    "us_views_millions": 59.2,
+    "imdb_score": 7.9
+  },
+  {
+    "rank": 22,
+    "title": "Kaiju No. 8",
+    "season": 1,
+    "imdb_id": "tt21975436",
+    "year": 2024,
+    "us_views_millions": 59.15,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 23,
+    "title": "To Be Hero X",
+    "season": 1,
+    "imdb_id": "tt23139038",
+    "year": 2025,
+    "us_views_millions": 58.63,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 24,
+    "title": "Stranger Things",
+    "season": 5,
+    "imdb_id": "tt4574334",
+    "year": 2025,
+    "us_views_millions": 58.49,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 25,
+    "title": "Haunted Hotel",
+    "season": 2,
+    "imdb_id": "tt32499579",
+    "year": 2026,
+    "us_views_millions": 58.44,
+    "imdb_score": 7.7
+  },
+  {
+    "rank": 26,
+    "title": "Percy Jackson and the Olympians",
+    "season": 3,
+    "imdb_id": "tt12324366",
+    "year": 2025,
+    "us_views_millions": 58.43,
+    "imdb_score": 7.0
+  },
+  {
+    "rank": 27,
+    "title": "Dragon Ball Daima",
+    "season": 1,
+    "imdb_id": "tt29485149",
+    "year": 2024,
+    "us_views_millions": 58.13,
+    "imdb_score": 7.8
+  },
+  {
+    "rank": 28,
+    "title": "Secret Level",
+    "season": 2,
+    "imdb_id": "tt33204697",
+    "year": 2025,
+    "us_views_millions": 58.12,
+    "imdb_score": 7.3
+  },
+  {
+    "rank": 29,
+    "title": "Frieren: Beyond Journey's End",
+    "season": 2,
+    "imdb_id": "tt22248376",
+    "year": 2024,
+    "us_views_millions": 57.85,
+    "imdb_score": 8.9
+  },
+  {
+    "rank": 30,
+    "title": "Squid Game",
+    "season": 3,
+    "imdb_id": "tt10919420",
+    "year": 2025,
+    "us_views_millions": 56.8,
+    "imdb_score": 7.9
+  },
+  {
+    "rank": 31,
+    "title": "Blue Eye Samurai",
+    "season": 1,
+    "imdb_id": "tt13309742",
+    "year": 2023,
+    "us_views_millions": 56.12,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 32,
+    "title": "The Mighty Nein",
+    "season": 1,
+    "imdb_id": "tt26453092",
+    "year": 2025,
+    "us_views_millions": 56.05,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 33,
+    "title": "The Legend of Vox Machina",
+    "season": 4,
+    "imdb_id": "tt11247158",
+    "year": 2025,
+    "us_views_millions": 56.03,
+    "imdb_score": 8.4
+  },
+  {
+    "rank": 34,
+    "title": "The Wonderfully Weird World of Gumball",
+    "season": 1,
+    "imdb_id": "tt36985473",
+    "year": 2025,
+    "us_views_millions": 56.0,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 35,
+    "title": "My Hero Academia",
+    "season": 8,
+    "imdb_id": "tt5626028",
+    "year": 2025,
+    "us_views_millions": 55.62,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 36,
+    "title": "The Mighty Nein",
+    "season": 2,
+    "imdb_id": "tt26453092",
+    "year": 2026,
+    "us_views_millions": 55.44,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 37,
+    "title": "Arcane",
+    "season": 2,
+    "imdb_id": "tt11126994",
+    "year": 2024,
+    "us_views_millions": 55.4,
+    "imdb_score": 9.0
+  },
+  {
+    "rank": 38,
+    "title": "The Wonderfully Weird World of Gumball",
+    "season": 2,
+    "imdb_id": "tt36985473",
+    "year": 2026,
+    "us_views_millions": 55.06,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 39,
+    "title": "Blood of Zeus",
+    "season": 3,
+    "imdb_id": "tt10009170",
+    "year": 2025,
+    "us_views_millions": 54.92,
+    "imdb_score": 7.5
+  },
+  {
+    "rank": 40,
+    "title": "Sean Combs: The Reckoning",
+    "season": 1,
+    "imdb_id": "tt33473000",
+    "year": 2025,
+    "us_views_millions": 54.84,
+    "imdb_score": 7.4
+  },
+  {
+    "rank": 41,
+    "title": "The Legend of Vox Machina",
+    "season": 5,
+    "imdb_id": "tt11247158",
+    "year": 2026,
+    "us_views_millions": 54.75,
+    "imdb_score": 8.4
+  },
+  {
+    "rank": 42,
+    "title": "The Amazing Digital Circus",
+    "season": 1,
+    "imdb_id": "tt27610198",
+    "year": 2023,
+    "us_views_millions": 54.52,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 43,
+    "title": "Jurassic World: Chaos Theory",
+    "season": 4,
+    "imdb_id": "tt29899148",
+    "year": 2025,
+    "us_views_millions": 53.99,
+    "imdb_score": 7.6
+  },
+  {
+    "rank": 44,
+    "title": "Invincible",
+    "season": 4,
+    "imdb_id": "tt6741278",
+    "year": 2024,
+    "us_views_millions": 53.91,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 45,
+    "title": "Star Wars: Tales of the Empire",
+    "season": 1,
+    "imdb_id": "tt32019314",
+    "year": 2024,
+    "us_views_millions": 53.83,
+    "imdb_score": 7.0
+  },
+  {
+    "rank": 46,
+    "title": "Delicious in Dungeon",
+    "season": 1,
+    "imdb_id": "tt21621494",
+    "year": 2024,
+    "us_views_millions": 53.71,
+    "imdb_score": 8.0
+  },
+  {
+    "rank": 47,
+    "title": "Batman: Caped Crusader",
+    "season": 2,
+    "imdb_id": "tt14681596",
+    "year": 2025,
+    "us_views_millions": 53.62,
+    "imdb_score": 7.2
+  },
+  {
+    "rank": 48,
+    "title": "Heated Rivalry",
+    "season": 1,
+    "imdb_id": "tt35495073",
+    "year": 2025,
+    "us_views_millions": 53.46,
+    "imdb_score": 9.1
+  },
+  {
+    "rank": 49,
+    "title": "Physical: Asia",
+    "season": 1,
+    "imdb_id": "tt35664835",
+    "year": 2025,
+    "us_views_millions": 53.14,
+    "imdb_score": 8.1
+  },
+  {
+    "rank": 50,
+    "title": "Jujutsu Kaisen",
+    "season": 3,
+    "imdb_id": "tt12343534",
+    "year": 2022,
+    "us_views_millions": 52.91,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 51,
+    "title": "Frieren: Beyond Journey's End",
+    "season": 1,
+    "imdb_id": "tt22248376",
+    "year": 2023,
+    "us_views_millions": 52.86,
+    "imdb_score": 8.9
+  },
+  {
+    "rank": 52,
+    "title": "Lego Star Wars: Rebuild the Galaxy",
+    "season": 2,
+    "imdb_id": "tt32306451",
+    "year": 2025,
+    "us_views_millions": 52.73,
+    "imdb_score": 7.1
+  },
+  {
+    "rank": 53,
+    "title": "The Beast in Me",
+    "season": 1,
+    "imdb_id": "tt31974367",
+    "year": 2025,
+    "us_views_millions": 52.23,
+    "imdb_score": 7.5
+  },
+  {
+    "rank": 54,
+    "title": "The Bad Guys: Breaking In",
+    "season": 1,
+    "imdb_id": "tt31392119",
+    "year": 2025,
+    "us_views_millions": 52.08,
+    "imdb_score": 6.4
+  },
+  {
+    "rank": 55,
+    "title": "Percy Jackson and the Olympians",
+    "season": 2,
+    "imdb_id": "tt12324366",
+    "year": 2024,
+    "us_views_millions": 51.95,
+    "imdb_score": 7.0
+  },
+  {
+    "rank": 56,
+    "title": "Star Wars: Tales of the Underworld",
+    "season": 1,
+    "imdb_id": "tt36414431",
+    "year": 2025,
+    "us_views_millions": 51.94,
+    "imdb_score": 7.1
+  },
+  {
+    "rank": 57,
+    "title": "Death by Lightning",
+    "season": 1,
+    "imdb_id": "tt31121364",
+    "year": 2025,
+    "us_views_millions": 51.89,
+    "imdb_score": 7.7
+  },
+  {
+    "rank": 58,
+    "title": "Spy x Family",
+    "season": 3,
+    "imdb_id": "tt13706018",
+    "year": 2024,
+    "us_views_millions": 51.7,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 59,
+    "title": "Konosuba: God's Blessing on This Wonderful World!",
+    "season": 3,
+    "imdb_id": "tt5370118",
+    "year": 2025,
+    "us_views_millions": 51.47,
+    "imdb_score": 7.8
+  },
+  {
+    "rank": 60,
+    "title": "Your Friendly Neighborhood Spider-Man",
+    "season": 1,
+    "imdb_id": "tt16027074",
+    "year": 2025,
+    "us_views_millions": 51.43,
+    "imdb_score": 7.5
+  },
+  {
+    "rank": 61,
+    "title": "Dorohedoro",
+    "season": 2,
+    "imdb_id": "tt11147852",
+    "year": 2025,
+    "us_views_millions": 51.39,
+    "imdb_score": 8.0
+  },
+  {
+    "rank": 62,
+    "title": "Blue Eye Samurai",
+    "season": 2,
+    "imdb_id": "tt13309742",
+    "year": 2024,
+    "us_views_millions": 51.26,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 63,
+    "title": "Secret Level",
+    "season": 1,
+    "imdb_id": "tt33204697",
+    "year": 2024,
+    "us_views_millions": 51.09,
+    "imdb_score": 7.3
+  },
+  {
+    "rank": 64,
+    "title": "Invincible",
+    "season": 3,
+    "imdb_id": "tt6741278",
+    "year": 2023,
+    "us_views_millions": 50.82,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 65,
+    "title": "Spy x Family",
+    "season": 2,
+    "imdb_id": "tt13706018",
+    "year": 2023,
+    "us_views_millions": 50.78,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 66,
+    "title": "Tojima Wants to Be a Kamen Rider",
+    "season": 1,
+    "imdb_id": "tt37532319",
+    "year": 2025,
+    "us_views_millions": 50.76,
+    "imdb_score": 8.0
+  },
+  {
+    "rank": 67,
+    "title": "Solar Opposites",
+    "season": 4,
+    "imdb_id": "tt8910922",
+    "year": 2023,
+    "us_views_millions": 50.48,
+    "imdb_score": 7.9
+  },
+  {
+    "rank": 68,
+    "title": "Jujutsu Kaisen",
+    "season": 2,
+    "imdb_id": "tt12343534",
+    "year": 2021,
+    "us_views_millions": 50.16,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 69,
+    "title": "The Terminal List: Dark Wolf",
+    "season": 1,
+    "imdb_id": "tt26576161",
+    "year": 2025,
+    "us_views_millions": 49.89,
+    "imdb_score": 7.6
+  },
+  {
+    "rank": 70,
+    "title": "The Boys",
+    "season": 5,
+    "imdb_id": "tt1190634",
+    "year": 2026,
+    "us_views_millions": 49.79,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 71,
+    "title": "Black Rabbit",
+    "season": 1,
+    "imdb_id": "tt23055142",
+    "year": 2025,
+    "us_views_millions": 49.73,
+    "imdb_score": 7.3
+  },
+  {
+    "rank": 72,
+    "title": "Scott Pilgrim Takes Off",
+    "season": 1,
+    "imdb_id": "tt16969708",
+    "year": 2023,
+    "us_views_millions": 49.62,
+    "imdb_score": 7.7
+  },
+  {
+    "rank": 73,
+    "title": "Batman: Caped Crusader",
+    "season": 1,
+    "imdb_id": "tt14681596",
+    "year": 2024,
+    "us_views_millions": 49.56,
+    "imdb_score": 7.2
+  },
+  {
+    "rank": 74,
+    "title": "My Adventures with Superman",
+    "season": 3,
+    "imdb_id": "tt14681924",
+    "year": 2025,
+    "us_views_millions": 49.54,
+    "imdb_score": 7.7
+  },
+  {
+    "rank": 75,
+    "title": "Hell's Paradise: Jigokuraku",
+    "season": 2,
+    "imdb_id": "tt13911284",
+    "year": 2024,
+    "us_views_millions": 49.44,
+    "imdb_score": 8.1
+  },
+  {
+    "rank": 76,
+    "title": "Tomb Raider: The Legend of Lara Croft",
+    "season": 2,
+    "imdb_id": "tt13930822",
+    "year": 2025,
+    "us_views_millions": 49.31,
+    "imdb_score": 5.5
+  },
+  {
+    "rank": 77,
+    "title": "Splinter Cell: Deathwatch",
+    "season": 1,
+    "imdb_id": "tt12809802",
+    "year": 2025,
+    "us_views_millions": 49.24,
+    "imdb_score": 6.8
+  },
+  {
+    "rank": 78,
+    "title": "Big Mouth",
+    "season": 7,
+    "imdb_id": "tt6524350",
+    "year": 2023,
+    "us_views_millions": 49.16,
+    "imdb_score": 7.8
+  },
+  {
+    "rank": 79,
+    "title": "Wind Breaker",
+    "season": 2,
+    "imdb_id": "tt29605391",
+    "year": 2025,
+    "us_views_millions": 49.13,
+    "imdb_score": 7.4
+  },
+  {
+    "rank": 80,
+    "title": "Alya Sometimes Hides Her Feelings in Russian",
+    "season": 2,
+    "imdb_id": "tt31131295",
+    "year": 2025,
+    "us_views_millions": 49.12,
+    "imdb_score": 7.2
+  },
+  {
+    "rank": 81,
+    "title": "Percy Jackson and the Olympians",
+    "season": 1,
+    "imdb_id": "tt12324366",
+    "year": 2023,
+    "us_views_millions": 49.11,
+    "imdb_score": 7.0
+  },
+  {
+    "rank": 82,
+    "title": "Demon Slayer: Kimetsu no Yaiba",
+    "season": 4,
+    "imdb_id": "tt9335498",
+    "year": 2024,
+    "us_views_millions": 48.99,
+    "imdb_score": 8.6
+  },
+  {
+    "rank": 83,
+    "title": "Terminator Zero",
+    "season": 1,
+    "imdb_id": "tt14153236",
+    "year": 2024,
+    "us_views_millions": 48.96,
+    "imdb_score": 6.9
+  },
+  {
+    "rank": 84,
+    "title": "The Legend of Vox Machina",
+    "season": 2,
+    "imdb_id": "tt11247158",
+    "year": 2023,
+    "us_views_millions": 48.87,
+    "imdb_score": 8.4
+  },
+  {
+    "rank": 85,
+    "title": "Grand Blue Dreaming",
+    "season": 2,
+    "imdb_id": "tt8086718",
+    "year": 2025,
+    "us_views_millions": 48.77,
+    "imdb_score": 7.9
+  },
+  {
+    "rank": 86,
+    "title": "The Legend of Vox Machina",
+    "season": 3,
+    "imdb_id": "tt11247158",
+    "year": 2024,
+    "us_views_millions": 48.75,
+    "imdb_score": 8.4
+  },
+  {
+    "rank": 87,
+    "title": "Creature Commandos",
+    "season": 2,
+    "imdb_id": "tt26545355",
+    "year": 2025,
+    "us_views_millions": 48.63,
+    "imdb_score": 7.8
+  },
+  {
+    "rank": 88,
+    "title": "Invincible",
+    "season": 2,
+    "imdb_id": "tt6741278",
+    "year": 2022,
+    "us_views_millions": 48.53,
+    "imdb_score": 8.7
+  },
+  {
+    "rank": 89,
+    "title": "Smiling Friends",
+    "season": 4,
+    "imdb_id": "tt12074628",
+    "year": 2023,
+    "us_views_millions": 48.53,
+    "imdb_score": 8.5
+  },
+  {
+    "rank": 90,
+    "title": "Queen of Tears",
+    "season": 1,
+    "imdb_id": "tt27668559",
+    "year": 2024,
+    "us_views_millions": 48.53,
+    "imdb_score": 8.2
+  },
+  {
+    "rank": 91,
+    "title": "Arcane",
+    "season": 1,
+    "imdb_id": "tt11126994",
+    "year": 2021,
+    "us_views_millions": 48.5,
+    "imdb_score": 9.0
+  },
+  {
+    "rank": 92,
+    "title": "Solar Opposites",
+    "season": 5,
+    "imdb_id": "tt8910922",
+    "year": 2024,
+    "us_views_millions": 48.43,
+    "imdb_score": 7.9
+  },
+  {
+    "rank": 93,
+    "title": "Mashle: Magic and Muscles",
+    "season": 3,
+    "imdb_id": "tt21209804",
+    "year": 2025,
+    "us_views_millions": 48.42,
+    "imdb_score": 7.5
+  },
+  {
+    "rank": 94,
+    "title": "Devil May Cry",
+    "season": 2,
+    "imdb_id": "tt15716776",
+    "year": 2026,
+    "us_views_millions": 48.31,
+    "imdb_score": 7.4
+  },
+  {
+    "rank": 95,
+    "title": "My Hero Academia: Vigilantes",
+    "season": 1,
+    "imdb_id": "tt35636246",
+    "year": 2025,
+    "us_views_millions": 48.22,
+    "imdb_score": 7.2
+  },
+  {
+    "rank": 96,
+    "title": "Secrets of the Silent Witch",
+    "season": 1,
+    "imdb_id": "tt33317800",
+    "year": 2025,
+    "us_views_millions": 48.07,
+    "imdb_score": 7.5
+  },
+  {
+    "rank": 97,
+    "title": "Wind Breaker",
+    "season": 1,
+    "imdb_id": "tt29605391",
+    "year": 2024,
+    "us_views_millions": 47.99,
+    "imdb_score": 7.4
+  },
+  {
+    "rank": 98,
+    "title": "Jurassic World: Chaos Theory",
+    "season": 2,
+    "imdb_id": "tt29899148",
+    "year": 2024,
+    "us_views_millions": 47.96,
+    "imdb_score": 7.6
+  },
+  {
+    "rank": 99,
+    "title": "The Water Magician",
+    "season": 1,
+    "imdb_id": "tt36592736",
+    "year": 2025,
+    "us_views_millions": 47.79,
+    "imdb_score": 6.9
+  },
+  {
+    "rank": 100,
+    "title": "#1 Happy Family USA",
+    "season": 2,
+    "imdb_id": "tt18566094",
+    "year": 2026,
+    "us_views_millions": 47.66,
+    "imdb_score": 6.7
+  }
+]

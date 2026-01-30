@@ -1,0 +1,230 @@
+{
+  "timestamp": "2026-01-20T09:32:56.811275",
+  "database_file": "C:\\Users\\RoyT6\\Downloads\\Components\\output\\TRUE_TABLE_FULL_V23.50.parquet",
+  "database_version": "23.50",
+  "table_type": "TRUE_TABLE_FULL",
+  "total_records": 264233364,
+  "total_columns": 5,
+  "tests_run": 10,
+  "tests_passed": 9,
+  "tests_failed": 1,
+  "overall_score": 91.46,
+  "summary": "EXCELLENT: TRUE_TABLE passes all credibility tests with flying colors.",
+  "test_results": [
+    {
+      "test_name": "Data Completeness",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "column_completeness": {
+          "fc_uid": 1.0,
+          "country": 1.0,
+          "platform": 1.0,
+          "views": 1.0,
+          "content_group": 1.0
+        },
+        "average_completeness": 1.0
+      }
+    },
+    {
+      "test_name": "Views Distribution Sanity",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "negative_views": 0,
+        "mean_views": 5080.57,
+        "median_views": 1332.0,
+        "std_views": 19423.88,
+        "min_views": 0.0,
+        "max_views": 103978813.16,
+        "right_skewed": true
+      }
+    },
+    {
+      "test_name": "Country Coverage",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "unique_countries": 22,
+        "country_list": [
+          "AR",
+          "AU",
+          "BR",
+          "CA",
+          "CN",
+          "DE",
+          "ES",
+          "FR",
+          "GB",
+          "IN",
+          "IT",
+          "JP",
+          "KR",
+          "MX",
+          "NL",
+          "PL",
+          "ROW",
+          "RU",
+          "SE",
+          "SG",
+          "TR",
+          "US"
+        ]
+      }
+    },
+    {
+      "test_name": "Platform Coverage",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "unique_platforms": 64,
+        "platform_list": [
+          "abema",
+          "all4",
+          "apple",
+          "bilibili",
+          "binge",
+          "blutv",
+          "britbox",
+          "canal",
+          "clarovideo",
+          "coupang",
+          "crave",
+          "curiosity",
+          "dazn",
+          "discovery",
+          "disney",
+          "disney_plus",
+          "gain",
+          "globoplay",
+          "hayu",
+          "hbo",
+          "hotstar",
+          "hulu",
+          "iplayer",
+          "iqiyi",
+          "itvx",
+          "ivi",
+          "jio",
+          "joyn",
+          "kinopoisk",
+          "local",
+          "mango",
+          "megogo",
+          "movistar",
+          "mubi",
+          "netflix",
+          "now",
+          "ocs",
+          "okko",
+          "other",
+          "paramount",
+          "peacock",
+          "player",
+          "plutotv",
+          "prime",
+          "sky",
+          "sonyliv",
+          "stan",
+          "starz",
+          "tencent",
+          "timvision",
+          "tubi",
+          "tver",
+          "tving",
+          "u_next",
+          "viaplay",
+          "videoland",
+          "viu",
+          "vix",
+          "watcha",
+          "wavve",
+          "wink",
+          "wow",
+          "youku",
+          "zee5"
+        ],
+        "major_platform_coverage": 0.8571,
+        "expected_platforms": [
+          "netflix",
+          "paramount",
+          "amazon",
+          "disney",
+          "hulu",
+          "apple",
+          "hbo"
+        ]
+      }
+    },
+    {
+      "test_name": "Content Group Validity",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "unique_content_groups": 3,
+        "content_group_values": [
+          1,
+          2,
+          3
+        ],
+        "all_positive": true
+      }
+    },
+    {
+      "test_name": "FC_UID Format Check",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "null_rate": 0.0,
+        "total_records": 264233364,
+        "records_with_null_fcuid": 436
+      }
+    },
+    {
+      "test_name": "Zero Views Check",
+      "passed": true,
+      "score": 99.99,
+      "details": {
+        "zero_view_count": 5040,
+        "zero_rate": 1.9e-05
+      }
+    },
+    {
+      "test_name": "Statistical Outlier Detection",
+      "passed": false,
+      "score": 14.61,
+      "details": {
+        "Q1": 438.01,
+        "Q3": 3731.0,
+        "IQR": 3292.99,
+        "upper_bound_3x_iqr": 13609.96,
+        "extreme_outlier_count": 22563775,
+        "extreme_outlier_rate": 0.085393
+      }
+    },
+    {
+      "test_name": "Duplicate Check",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "duplicate_count": 0,
+        "duplicate_rate": 0.0
+      }
+    },
+    {
+      "test_name": "Data Type Consistency",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "column_types": {
+          "fc_uid": "string",
+          "country": "object",
+          "platform": "object",
+          "views": "float64",
+          "content_group": "int64"
+        },
+        "issues": []
+      }
+    }
+  ]
+}

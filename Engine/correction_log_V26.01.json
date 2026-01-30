@@ -1,0 +1,9 @@
+{
+  "timestamp": "2026-01-24T09:03:23.613873",
+  "input_file": "BFD_V26.00.parquet",
+  "output_file": "BFD_V26.01.parquet",
+  "fix_applied": "SET end_year = start_year WHERE end_year < start_year",
+  "records_fixed": 1468,
+  "schema_compliance": "V27.00",
+  "verification": "PASSED - 0 aberrations remaining"
+}

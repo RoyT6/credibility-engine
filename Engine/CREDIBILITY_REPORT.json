@@ -1,0 +1,24 @@
+{
+  "timestamp": "2026-01-18T10:57:04.961825",
+  "version": "10.0",
+  "total_titles": 765860,
+  "average_credibility_score": 0.06,
+  "average_multiplier": 0.999,
+  "gap_distribution": {
+    "warning": 764974,
+    "critical": 597,
+    "good": 190,
+    "acceptable": 99
+  },
+  "critical_count": 597,
+  "warning_count": 764974,
+  "external_sources_loaded": {
+    "imdb_tv": 100,
+    "imdb_movies": 100,
+    "rt_tv": 100,
+    "rt_movies": 100,
+    "flixpatrol_tv": 100,
+    "flixpatrol_movies": 100
+  },
+  "credibility_health_score": 30.0
+}

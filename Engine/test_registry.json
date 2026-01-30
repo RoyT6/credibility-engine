@@ -1,0 +1,19 @@
+{
+  "tested_files": {
+    "C:\\Users\\RoyT6\\Downloads\\BFD_Star_Schema_V23.81.parquet": {
+      "hash": "1293652334_1768943853.0770593",
+      "tested_at": "2026-01-21T20:03:40.348209",
+      "overall_score": 49.8,
+      "passed": 7,
+      "failed": 5
+    },
+    "C:\\Users\\RoyT6\\Downloads\\BFD_V23.81.parquet": {
+      "hash": "3617584326_1768947546.210096",
+      "tested_at": "2026-01-21T20:04:07.608172",
+      "overall_score": 82.94,
+      "passed": 9,
+      "failed": 3
+    }
+  },
+  "last_run": "2026-01-21T20:04:07.608187"
+}

@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-01-22T02:08:49.388440",
+  "database_file": "BFD_V24.02.parquet",
+  "database_rows": 765860,
+  "database_columns": 1702,
+  "v26_schema_results": {
+    "tests": [
+      {
+        "name": "Required Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "missing": []
+        }
+      },
+      {
+        "name": "V26 Nielsen Weekly Columns",
+        "passed": false,
+        "score": 0.0,
+        "details": {
+          "found": 0,
+          "expected": 21,
+          "missing": [
+            "nielsen_minutes_millions",
+            "avg_view_duration_min",
+            "streaming_platform_primary",
+            "period_start",
+            "period_end",
+            "views_weekly_total",
+            "views_weekly_us",
+            "views_weekly_cn",
+            "views_weekly_in",
+            "views_weekly_gb",
+            "views_weekly_br",
+            "views_weekly_de",
+            "views_weekly_jp",
+            "views_weekly_fr",
+            "views_weekly_ca",
+            "views_weekly_mx",
+            "views_weekly_au",
+            "views_weekly_es",
+            "views_weekly_it",
+            "views_weekly_kr",
+            "views_weekly_row"
+          ]
+        }
+      },
+      {
+        "name": "22-Country Allocation",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "countries_with_views": 22,
+          "expected": 22
+        }
+      },
+      {
+        "name": "Column Count (V26.00)",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "actual": 1702,
+          "expected_range": "1700-1800"
+        }
+      },
+      {
+        "name": "Abstract Signal Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "count": 20
+        }
+      },
+      {
+        "name": "Title Type Validation",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "unique_types": [
+            "tv_show",
+            "film"
+          ],
+          "invalid": []
+        }
+      },
+      {
+        "name": "fc_uid Format",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "valid_sample": 100,
+          "sample_size": 100
+        }
+      }
+    ],
+    "passed": 6,
+    "failed": 1,
+    "warnings": 0
+  },
+  "v26_schema_score": 85.71428571428571,
+  "common_sense_score": 82.94,
+  "combined_score": 84.32714285714286,
+  "compliance_status": "V26.00 NOT COMPLIANT - UPGRADE NEEDED"
+}

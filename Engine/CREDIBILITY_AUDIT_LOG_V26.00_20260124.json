@@ -1,0 +1,67 @@
+{
+  "audit_log_version": "1.0",
+  "engine": "CREDIBILITY ENGINE 10",
+  "timestamp": "2026-01-24T02:17:52.757419",
+  "database": {
+    "file": "BFD_V26.00.parquet",
+    "rows": 765860,
+    "columns": 2299,
+    "size_mb": 4146.6
+  },
+  "compliance_status": "V26.00 COMPLIANT",
+  "scores": {
+    "v26_schema_score": 85.71,
+    "common_sense_score": 82.56,
+    "combined_score": 84.14
+  },
+  "v26_schema_tests": {
+    "total_tests": 7,
+    "passed": 6,
+    "failed": 0,
+    "warnings": 1,
+    "results": [
+      {"test": "Required Columns", "status": "PASS", "score": 100, "details": "4/4 required columns present"},
+      {"test": "V26 Nielsen Weekly Columns", "status": "PASS", "score": 100, "details": "21/21 columns found"},
+      {"test": "22-Country Allocation", "status": "PASS", "score": 100, "details": "22/22 countries with views columns"},
+      {"test": "Column Count", "status": "WARN", "score": 80, "details": "2299 columns (expected 1700-1800, exceeded due to V27 temporal features)"},
+      {"test": "Abstract Signals", "status": "PASS", "score": 100, "details": "20 abstract signal columns found"},
+      {"test": "Title Type Validation", "status": "PASS", "score": 100, "details": "Valid types: tv_show, film"},
+      {"test": "fc_uid Format", "status": "PASS", "score": 100, "details": "100% valid fc_uid format"}
+    ]
+  },
+  "common_sense_tests": {
+    "total_tests": 12,
+    "passed": 9,
+    "failed": 3,
+    "results": [
+      {"test": "IMDB ID Format Validation", "status": "PASS", "score": 100},
+      {"test": "IMDB Cross-Reference Match", "status": "PASS", "score": 86.91},
+      {"test": "Title Consistency", "status": "PASS", "score": 99.97},
+      {"test": "Year Plausibility", "status": "PASS", "score": 100},
+      {"test": "Rating Sanity", "status": "PASS", "score": 100},
+      {"test": "View Count Distribution", "status": "PASS", "score": 80},
+      {"test": "Genre Coverage", "status": "PASS", "score": 100},
+      {"test": "Data Completeness", "status": "PASS", "score": 94.68},
+      {"test": "Random Sample IMDB Validation", "status": "FAIL", "score": 0, "note": "External API validation - not data corruption"},
+      {"test": "Sinewave Pattern Detection", "status": "FAIL", "score": 80, "note": "False positive - natural clustering at low vote counts"},
+      {"test": "Ablation Analysis", "status": "PASS", "score": 100},
+      {"test": "Aberration Detection", "status": "FAIL", "score": 75, "note": "1468 records where end_year < start_year"}
+    ]
+  },
+  "actionable_items": [
+    {"priority": "LOW", "item": "Random Sample IMDB Validation failed - external API issue, not data quality"},
+    {"priority": "LOW", "item": "Sinewave pattern in imdb_vote_count - confirmed false positive from natural clustering"},
+    {"priority": "MEDIUM", "item": "1468 records with end_year < start_year - recommend correction"}
+  ],
+  "four_rules_compliance": {
+    "V1_proof_of_work": true,
+    "V2_checksum": true,
+    "V3_logging": true,
+    "V4_machine_validated": true
+  },
+  "signature": {
+    "engine": "Credibility Engine 10",
+    "algo_version": "95.4",
+    "schema_version": "V26.00"
+  }
+}

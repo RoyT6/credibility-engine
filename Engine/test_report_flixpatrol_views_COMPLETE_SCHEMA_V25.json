@@ -1,0 +1,222 @@
+{
+  "timestamp": "2026-01-21T19:49:53.788128",
+  "database_version": "unknown",
+  "database_file": "C:\\Users\\RoyT6\\Downloads\\Views TRaining Data\\flixpatrol_views_COMPLETE_SCHEMA_V25.parquet",
+  "total_records": 128196,
+  "tests_run": 12,
+  "tests_passed": 10,
+  "tests_failed": 2,
+  "overall_score": 82.46,
+  "summary": "GOOD: Database is generally reliable but has some areas for improvement.",
+  "test_results": [
+    {
+      "test_name": "IMDB ID Format Validation",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "valid_count": 99918,
+        "total_with_id": 99920,
+        "valid_rate": 1.0,
+        "invalid_examples": [
+          "tt1821359897",
+          "tt1838137113"
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "IMDB Cross-Reference Match",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "matched_count": 191,
+        "reference_count": 191,
+        "match_rate": 1.0,
+        "missing_examples": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Title Consistency",
+      "passed": true,
+      "score": 99.97,
+      "details": {
+        "empty_titles": 0,
+        "very_short_titles": 37,
+        "very_long_titles": 0,
+        "issue_rate": 0.0003
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Year Plausibility",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "error": "year column not found"
+      },
+      "recommendations": [
+        "Consider adding year information"
+      ],
+      "severity": "info"
+    },
+    {
+      "test_name": "Rating Sanity",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "info": "No rating column found"
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "View Count Distribution",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "view_column": "total_views",
+        "total_records": 3047,
+        "mean_views": 8606826.39,
+        "std_views": 21243947.02,
+        "outlier_count": 45,
+        "outlier_rate": 0.0148,
+        "negative_count": 0,
+        "coefficient_of_variation": 2.4683
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Genre Coverage",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "info": "No genres column found"
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Data Completeness",
+      "passed": true,
+      "score": 92.65,
+      "details": {
+        "column_completeness": {
+          "title": 1.0,
+          "imdb_id": 0.7794,
+          "title_type": 1.0
+        },
+        "average_completeness": 0.9265,
+        "low_completeness_columns": [
+          "imdb_id"
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Random Sample IMDB Validation",
+      "passed": false,
+      "score": 2.0,
+      "details": {
+        "sample_size": 100,
+        "matched_correctly": 2,
+        "match_rate": 0.02,
+        "mismatch_examples": []
+      },
+      "recommendations": [
+        "Review title/year data accuracy",
+        "Cross-reference with IMDB data source"
+      ],
+      "severity": "warning"
+    },
+    {
+      "test_name": "Sinewave Pattern Detection",
+      "passed": false,
+      "score": 80,
+      "details": {
+        "columns_analyzed": [
+          "total_views",
+          "total_hours_viewed",
+          "views_h1_2023_total"
+        ],
+        "sinewave_detections": [
+          {
+            "column": "views_h1_2023_total",
+            "suspicious_peaks": 192,
+            "max_power": 0.8793770246202238
+          }
+        ],
+        "synthetic_data_risk": "HIGH"
+      },
+      "recommendations": [
+        "Investigate potential synthetic/fake data generation",
+        "Suspicious periodic patterns found in: ['views_h1_2023_total']"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Ablation Analysis",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "checks_run": 2,
+        "checks_passed": 2,
+        "issues_found": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Aberration Detection",
+      "passed": true,
+      "score": 90,
+      "details": {
+        "checks_run": 3,
+        "aberrations_found": 1,
+        "critical_aberrations": 0,
+        "warning_aberrations": 1,
+        "aberration_details": [
+          {
+            "type": "Logical Contradiction",
+            "field": "imdb_id/title",
+            "issue": "11 IMDB IDs with inconsistent titles",
+            "severity": "warning"
+          }
+        ]
+      },
+      "recommendations": [],
+      "severity": "info"
+    }
+  ],
+  "actionable_items": [
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Review title/year data accuracy",
+      "score_impact": 9.8
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Cross-reference with IMDB data source",
+      "score_impact": 9.8
+    },
+    {
+      "test": "Sinewave Pattern Detection",
+      "severity": "critical",
+      "action": "Investigate potential synthetic/fake data generation",
+      "score_impact": 2.0
+    },
+    {
+      "test": "Sinewave Pattern Detection",
+      "severity": "critical",
+      "action": "Suspicious periodic patterns found in: ['views_h1_2023_total']",
+      "score_impact": 2.0
+    }
+  ]
+}

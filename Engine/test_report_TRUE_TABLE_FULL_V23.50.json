@@ -1,0 +1,194 @@
+{
+  "timestamp": "2026-01-20T09:15:14.105822",
+  "database_version": "23.50",
+  "database_file": "C:\\Users\\RoyT6\\Downloads\\Components\\output\\TRUE_TABLE_FULL_V23.50.parquet",
+  "total_records": 264233364,
+  "tests_run": 12,
+  "tests_passed": 7,
+  "tests_failed": 5,
+  "overall_score": 49.8,
+  "summary": "POOR: Database has significant credibility issues requiring immediate attention.",
+  "test_results": [
+    {
+      "test_name": "IMDB ID Format Validation",
+      "passed": false,
+      "score": 0,
+      "details": {
+        "error": "imdb_id column not found"
+      },
+      "recommendations": [
+        "Add imdb_id column to database"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "IMDB Cross-Reference Match",
+      "passed": false,
+      "score": 0,
+      "details": {
+        "error": "imdb_id column not found"
+      },
+      "recommendations": [
+        "Add imdb_id column to database"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Title Consistency",
+      "passed": false,
+      "score": 0,
+      "details": {
+        "error": "title column not found"
+      },
+      "recommendations": [
+        "Add title column to database"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Year Plausibility",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "error": "year column not found"
+      },
+      "recommendations": [
+        "Consider adding year information"
+      ],
+      "severity": "info"
+    },
+    {
+      "test_name": "Rating Sanity",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "info": "No rating column found"
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "View Count Distribution",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "view_column": "views",
+        "total_records": 264233364,
+        "mean_views": 5080.57,
+        "std_views": 19423.88,
+        "outlier_count": 2207719,
+        "outlier_rate": 0.0084,
+        "negative_count": 0,
+        "coefficient_of_variation": 3.8232
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Genre Coverage",
+      "passed": true,
+      "score": 80,
+      "details": {
+        "info": "No genres column found"
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Data Completeness",
+      "passed": false,
+      "score": 0,
+      "details": {
+        "error": "No key columns found"
+      },
+      "recommendations": [
+        "Verify database schema"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Random Sample IMDB Validation",
+      "passed": false,
+      "score": 0,
+      "details": {
+        "error": "imdb_id column not found"
+      },
+      "recommendations": [
+        "Add imdb_id column to database"
+      ],
+      "severity": "critical"
+    },
+    {
+      "test_name": "Sinewave Pattern Detection",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "columns_analyzed": [
+          "views"
+        ],
+        "sinewave_detections": [],
+        "synthetic_data_risk": "LOW"
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Ablation Analysis",
+      "passed": true,
+      "score": 100.0,
+      "details": {
+        "checks_run": 1,
+        "checks_passed": 1,
+        "issues_found": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    },
+    {
+      "test_name": "Aberration Detection",
+      "passed": true,
+      "score": 100,
+      "details": {
+        "checks_run": 0,
+        "aberrations_found": 0,
+        "critical_aberrations": 0,
+        "warning_aberrations": 0,
+        "aberration_details": []
+      },
+      "recommendations": [],
+      "severity": "info"
+    }
+  ],
+  "actionable_items": [
+    {
+      "test": "IMDB Cross-Reference Match",
+      "severity": "critical",
+      "action": "Add imdb_id column to database",
+      "score_impact": 10.0
+    },
+    {
+      "test": "Data Completeness",
+      "severity": "critical",
+      "action": "Verify database schema",
+      "score_impact": 10.0
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "critical",
+      "action": "Add imdb_id column to database",
+      "score_impact": 10.0
+    },
+    {
+      "test": "IMDB ID Format Validation",
+      "severity": "critical",
+      "action": "Add imdb_id column to database",
+      "score_impact": 8.0
+    },
+    {
+      "test": "Title Consistency",
+      "severity": "critical",
+      "action": "Add title column to database",
+      "score_impact": 8.0
+    }
+  ]
+}

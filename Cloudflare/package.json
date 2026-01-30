@@ -1,0 +1,22 @@
+{
+  "name": "viewerdbx-credibility-scheduler",
+  "version": "1.0.0",
+  "description": "ViewerDBX Credibility Learning Scheduler - Cloudflare Worker",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "tail": "wrangler tail"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  },
+  "keywords": [
+    "viewerdbx",
+    "credibility",
+    "cloudflare-workers"
+  ],
+  "author": "ViewerDBX",
+  "license": "MIT"
+}

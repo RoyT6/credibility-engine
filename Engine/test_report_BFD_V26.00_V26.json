@@ -1,0 +1,82 @@
+{
+  "timestamp": "2026-01-24T02:17:52.757419",
+  "database_file": "BFD_V26.00.parquet",
+  "database_rows": 765860,
+  "database_columns": 2299,
+  "v26_schema_results": {
+    "tests": [
+      {
+        "name": "Required Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "missing": []
+        }
+      },
+      {
+        "name": "V26 Nielsen Weekly Columns",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "found": 21,
+          "expected": 21,
+          "missing": []
+        }
+      },
+      {
+        "name": "22-Country Allocation",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "countries_with_views": 22,
+          "expected": 22
+        }
+      },
+      {
+        "name": "Column Count (V26.00)",
+        "passed": false,
+        "score": 80,
+        "details": {
+          "actual": 2299,
+          "expected_range": "1700-1800"
+        }
+      },
+      {
+        "name": "Abstract Signal Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "count": 20
+        }
+      },
+      {
+        "name": "Title Type Validation",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "unique_types": [
+            "tv_show",
+            "film"
+          ],
+          "invalid": []
+        }
+      },
+      {
+        "name": "fc_uid Format",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "valid_sample": 100,
+          "sample_size": 100
+        }
+      }
+    ],
+    "passed": 6,
+    "failed": 0,
+    "warnings": 1
+  },
+  "v26_schema_score": 85.71428571428571,
+  "common_sense_score": 82.56,
+  "combined_score": 84.13714285714286,
+  "compliance_status": "V26.00 COMPLIANT"
+}

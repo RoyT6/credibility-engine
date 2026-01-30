@@ -1,0 +1,104 @@
+{
+  "timestamp": "2026-01-24T20:34:02.720032",
+  "database_file": "BFD_V27.02.parquet",
+  "database_rows": 765860,
+  "database_columns": 2302,
+  "v27_schema_results": {
+    "tests": [
+      {
+        "name": "Required Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "missing": []
+        }
+      },
+      {
+        "name": "Studio Columns Present",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "found": [
+            "studio",
+            "production_country",
+            "studio_headquarters",
+            "studio_hits",
+            "production_companies"
+          ],
+          "missing": []
+        }
+      },
+      {
+        "name": "Nielsen Weekly Columns",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "found": 12,
+          "expected": 12
+        }
+      },
+      {
+        "name": "22-Country Allocation",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "countries_with_views": 22,
+          "expected": 22
+        }
+      },
+      {
+        "name": "Column Count",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "actual": 2302,
+          "expected_min": 2200
+        }
+      },
+      {
+        "name": "Abstract Signal Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "count": 20
+        }
+      },
+      {
+        "name": "Title Type Validation",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "unique_types": [
+            "tv_show",
+            "film"
+          ],
+          "invalid": []
+        }
+      },
+      {
+        "name": "fc_uid Format",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "valid_sample": 100,
+          "sample_size": 100
+        }
+      },
+      {
+        "name": "Date Aberration Check",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "aberrations": 0
+        }
+      }
+    ],
+    "passed": 9,
+    "failed": 0,
+    "warnings": 0
+  },
+  "v27_schema_score": 100.0,
+  "common_sense_score": 84.56,
+  "combined_score": 92.28,
+  "compliance_status": "V27.02 COMPLIANT"
+}

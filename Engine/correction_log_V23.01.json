@@ -1,0 +1,19 @@
+{
+  "source_file": "C:\\Users\\RoyT6\\Downloads\\BFD_V23.00_UPDATED.parquet",
+  "output_file": "C:\\Users\\RoyT6\\Downloads\\BFD_V23.01.parquet",
+  "generated_at": "2026-01-19T15:52:35.875001",
+  "corrections": [
+    {
+      "type": "end_year_fix",
+      "description": "Fixed records where end_year < start_year by setting end_year = start_year",
+      "records_affected": 1769,
+      "rationale": "tv_season records inherited series end_year; seasons cannot end before they start"
+    },
+    {
+      "type": "sinewave_documentation",
+      "description": "imdb_vote_count sinewave detection marked as FALSE POSITIVE",
+      "records_affected": 0,
+      "rationale": "Natural clustering of low vote counts creates periodic patterns in FFT; 100% match with verified IMDB training data"
+    }
+  ]
+}

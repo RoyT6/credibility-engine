@@ -1,0 +1,128 @@
+{
+  "timestamp": "2026-01-25T15:05:09.489600",
+  "database_file": "BFD_V27.54.parquet",
+  "database_rows": 766452,
+  "database_columns": 2267,
+  "v27_schema_results": {
+    "tests": [
+      {
+        "name": "Required Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "missing": []
+        }
+      },
+      {
+        "name": "FlixPatrol Columns Present",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "found": [
+            "flixpatrol_id",
+            "flixpatrol_points",
+            "flixpatrol_rank"
+          ],
+          "missing": []
+        }
+      },
+      {
+        "name": "Temporal Views Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "count": 380
+        }
+      },
+      {
+        "name": "Temporal Columns Have Data",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "sample_checked": 5,
+          "with_data": 5
+        }
+      },
+      {
+        "name": "22-Country Allocation",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "countries_with_views": 22,
+          "expected": 22
+        }
+      },
+      {
+        "name": "Column Count",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "actual": 2267,
+          "expected_min": 2200
+        }
+      },
+      {
+        "name": "Abstract Signal Columns",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "count": 20
+        }
+      },
+      {
+        "name": "Title Type Validation",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "unique_types": [
+            "tv_show",
+            "film"
+          ],
+          "invalid": []
+        }
+      },
+      {
+        "name": "fc_uid Format",
+        "passed": true,
+        "score": 100.0,
+        "details": {
+          "valid_sample": 100,
+          "sample_size": 100
+        }
+      },
+      {
+        "name": "Date Aberration Check",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "aberrations": 0
+        }
+      },
+      {
+        "name": "Row Count",
+        "passed": true,
+        "score": 100,
+        "details": {
+          "actual": 766452,
+          "expected_min": 750000
+        }
+      },
+      {
+        "name": "views_computed Population",
+        "passed": "True",
+        "score": 93.0625792613236,
+        "details": {
+          "non_null": 713280,
+          "percentage": 93.06
+        }
+      }
+    ],
+    "passed": 12,
+    "failed": 0,
+    "warnings": 0
+  },
+  "v27_schema_score": 100.0,
+  "common_sense_score": 97.57,
+  "combined_score": 98.785,
+  "compliance_status": "V27.54 COMPLIANT"
+}

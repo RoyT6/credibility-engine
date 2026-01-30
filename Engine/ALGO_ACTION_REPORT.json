@@ -1,0 +1,83 @@
+{
+  "success": true,
+  "databases_tested": 3,
+  "overall_health": "NEEDS_ATTENTION",
+  "scores": {
+    "BFD_Star_Schema_V22.03.parquet": 49.8,
+    "BFD_V22.04.parquet": 82.86,
+    "BFD_V23.00.parquet": 82.86
+  },
+  "actionable_items": [
+    {
+      "test": "IMDB Cross-Reference Match",
+      "severity": "critical",
+      "action": "Add imdb_id column to database",
+      "score_impact": 10.0,
+      "database": "BFD_Star_Schema_V22.03.parquet"
+    },
+    {
+      "test": "Data Completeness",
+      "severity": "critical",
+      "action": "Verify database schema",
+      "score_impact": 10.0,
+      "database": "BFD_Star_Schema_V22.03.parquet"
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "critical",
+      "action": "Add imdb_id column to database",
+      "score_impact": 10.0,
+      "database": "BFD_Star_Schema_V22.03.parquet"
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Review title/year data accuracy",
+      "score_impact": 10.0,
+      "database": "BFD_V22.04.parquet"
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Cross-reference with IMDB data source",
+      "score_impact": 10.0,
+      "database": "BFD_V22.04.parquet"
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Review title/year data accuracy",
+      "score_impact": 10.0,
+      "database": "BFD_V23.00.parquet"
+    },
+    {
+      "test": "Random Sample IMDB Validation",
+      "severity": "warning",
+      "action": "Cross-reference with IMDB data source",
+      "score_impact": 10.0,
+      "database": "BFD_V23.00.parquet"
+    },
+    {
+      "test": "IMDB ID Format Validation",
+      "severity": "critical",
+      "action": "Add imdb_id column to database",
+      "score_impact": 8.0,
+      "database": "BFD_Star_Schema_V22.03.parquet"
+    },
+    {
+      "test": "Title Consistency",
+      "severity": "critical",
+      "action": "Add title column to database",
+      "score_impact": 8.0,
+      "database": "BFD_Star_Schema_V22.03.parquet"
+    },
+    {
+      "test": "Sinewave Pattern Detection",
+      "severity": "critical",
+      "action": "Investigate potential synthetic/fake data generation",
+      "score_impact": 2.0,
+      "database": "BFD_V22.04.parquet"
+    }
+  ],
+  "generated_at": "2026-01-19T14:07:38.296105"
+}

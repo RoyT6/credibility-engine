@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-01-24T09:00:25.416681",
+  "database": "BFD_V26.00.parquet",
+  "total_aberrations": 1468,
+  "sample_size": 20,
+  "tmdb_corrections": 0,
+  "inferred_corrections": 0,
+  "recommended_fix": {
+    "method": "SET_END_YEAR_EQUALS_START_YEAR",
+    "rationale": "Per Schema V27.00: end_year < start_year is a DATA ERROR. The safest fix is to set end_year = start_year for ongoing/single-season shows.",
+    "affected_rows": 1468,
+    "validation": "Verify with TMDB API for shows with tmdb_id before bulk update"
+  },
+  "sample_corrections": []
+}
