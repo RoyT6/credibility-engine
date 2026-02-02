@@ -1,0 +1,491 @@
+{
+  "timestamp": "2026-01-31T17:24:47.451556",
+  "engine_version": "1.0",
+  "files_tested": 4,
+  "average_score": 71.57000000000001,
+  "individual_reports": [
+    {
+      "timestamp": "2026-01-31T17:24:47.397792",
+      "version": "1.0",
+      "total_tests": 10,
+      "tests_passed": 7,
+      "overall_score": 64.88,
+      "grade": "D",
+      "test_results": [
+        {
+          "test": "Multiplier Range Check",
+          "passed": false,
+          "score": 0,
+          "details": {
+            "error": "No multiplier data to check"
+          }
+        },
+        {
+          "test": "Sum Consistency Check",
+          "details": {
+            "quarterly_monthly_ratio": "2.77x",
+            "annual_half_year_ratio": "2.08x"
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Confidence Decay Check",
+          "details": {
+            "avg_confidence": "0.520",
+            "min_confidence": "0.505",
+            "max_confidence": "0.556",
+            "unique_values": 4,
+            "in_valid_range": "100.0%"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Platform Bounds Check",
+          "details": {
+            "platforms_checked": 8,
+            "platforms_in_bounds": 0,
+            "platform_totals": {
+              "Netflix": "8,804,588,150",
+              "Disney+": "0",
+              "Prime Video": "0",
+              "Hulu": "2,245,246,040",
+              "Max": "3,817,901,195"
+            }
+          },
+          "passed": false,
+          "score": 0.0
+        },
+        {
+          "test": "Title Bounds Check",
+          "details": {
+            "total_titles": 8,
+            "too_large_count": "1",
+            "too_small_count": "0",
+            "median_annual": "3,163,698,665",
+            "max_annual": "241,489,098,167",
+            "min_annual": "1,791,317,956"
+          },
+          "passed": "True",
+          "score": 93.75
+        },
+        {
+          "test": "Seasonal Pattern Check",
+          "passed": true,
+          "score": 75,
+          "details": {
+            "note": "No date column for seasonal analysis"
+          }
+        },
+        {
+          "test": "Ratio Stability Check",
+          "details": {
+            "levels_checked": 3,
+            "stability_score": "1.00"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Zero/Null Integrity Check",
+          "details": {
+            "issues_found": 0,
+            "issues": [
+              "None"
+            ]
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Outlier Detection",
+          "passed": true,
+          "score": 80,
+          "details": {
+            "note": "Insufficient data for outlier analysis"
+          }
+        },
+        {
+          "test": "Cross-Validation Check",
+          "details": {
+            "benchmarks_checked": 4,
+            "benchmarks_valid": 0,
+            "results": {
+              "Stranger Things": "FAIL (nan vs 15,000,000,000-30,000,000,000)",
+              "Bluey": "FAIL (nan vs 30,000,000,000-60,000,000,000)",
+              "Grey's Anatomy": "FAIL (4,024,274,231 vs 40,000,000,000-55,000,000,000)",
+              "Squid Game": "FAIL (nan vs 15,000,000,000-25,000,000,000)"
+            }
+          },
+          "passed": false,
+          "score": 0.0
+        }
+      ],
+      "file": "extrapolated_Independent_Non_Netflix_Views_Data.csv"
+    },
+    {
+      "timestamp": "2026-01-31T17:24:47.409768",
+      "version": "1.0",
+      "total_tests": 10,
+      "tests_passed": 7,
+      "overall_score": 66.48,
+      "grade": "D",
+      "test_results": [
+        {
+          "test": "Multiplier Range Check",
+          "passed": false,
+          "score": 0,
+          "details": {
+            "error": "No multiplier data to check"
+          }
+        },
+        {
+          "test": "Sum Consistency Check",
+          "details": {
+            "quarterly_monthly_ratio": "2.89x",
+            "annual_half_year_ratio": "2.08x"
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Confidence Decay Check",
+          "details": {
+            "avg_confidence": "0.535",
+            "min_confidence": "0.505",
+            "max_confidence": "0.575",
+            "unique_values": 4,
+            "in_valid_range": "100.0%"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Platform Bounds Check",
+          "details": {
+            "platforms_checked": 8,
+            "platforms_in_bounds": 0,
+            "platform_totals": {
+              "Netflix": "43,622,072,851",
+              "Disney+": "27,973,321,635",
+              "Prime Video": "9,619,917,496",
+              "Hulu": "18,868,462,710",
+              "Max": "11,219,817,115"
+            }
+          },
+          "passed": false,
+          "score": 0.0
+        },
+        {
+          "test": "Title Bounds Check",
+          "details": {
+            "total_titles": 64,
+            "too_large_count": "1",
+            "too_small_count": "0",
+            "median_annual": "2,410,150,837",
+            "max_annual": "241,489,098,167",
+            "min_annual": "178,582,891"
+          },
+          "passed": "True",
+          "score": 99.21875
+        },
+        {
+          "test": "Seasonal Pattern Check",
+          "passed": true,
+          "score": 75,
+          "details": {
+            "note": "No date column for seasonal analysis"
+          }
+        },
+        {
+          "test": "Ratio Stability Check",
+          "details": {
+            "levels_checked": 3,
+            "stability_score": "1.00"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Zero/Null Integrity Check",
+          "details": {
+            "issues_found": 0,
+            "issues": [
+              "None"
+            ]
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Outlier Detection",
+          "details": {
+            "total_values": 64,
+            "outliers_low": "0",
+            "outliers_high": "3",
+            "outlier_pct": "4.69%",
+            "iqr_bounds": "-5,127,651,893 - 10,234,948,423"
+          },
+          "passed": "True",
+          "score": 90.625
+        },
+        {
+          "test": "Cross-Validation Check",
+          "details": {
+            "benchmarks_checked": 4,
+            "benchmarks_valid": 0,
+            "results": {
+              "Stranger Things": "FAIL (10,409,012,823 vs 15,000,000,000-30,000,000,000)",
+              "Bluey": "FAIL (4,839,119,739 vs 30,000,000,000-60,000,000,000)",
+              "Grey's Anatomy": "FAIL (4,258,440,447 vs 40,000,000,000-55,000,000,000)",
+              "Squid Game": "FAIL (2,903,452,966 vs 15,000,000,000-25,000,000,000)"
+            }
+          },
+          "passed": false,
+          "score": 0.0
+        }
+      ],
+      "file": "extrapolated_Independent_Non_Netflix_Views_Data_20260121_171954.csv"
+    },
+    {
+      "timestamp": "2026-01-31T17:24:47.421038",
+      "version": "1.0",
+      "total_tests": 10,
+      "tests_passed": 7,
+      "overall_score": 64.88,
+      "grade": "D",
+      "test_results": [
+        {
+          "test": "Multiplier Range Check",
+          "passed": false,
+          "score": 0,
+          "details": {
+            "error": "No multiplier data to check"
+          }
+        },
+        {
+          "test": "Sum Consistency Check",
+          "details": {
+            "quarterly_monthly_ratio": "2.77x",
+            "annual_half_year_ratio": "2.08x"
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Confidence Decay Check",
+          "details": {
+            "avg_confidence": "0.520",
+            "min_confidence": "0.505",
+            "max_confidence": "0.556",
+            "unique_values": 4,
+            "in_valid_range": "100.0%"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Platform Bounds Check",
+          "details": {
+            "platforms_checked": 8,
+            "platforms_in_bounds": 0,
+            "platform_totals": {
+              "Netflix": "8,804,588,150",
+              "Disney+": "0",
+              "Prime Video": "0",
+              "Hulu": "2,245,246,040",
+              "Max": "3,817,901,195"
+            }
+          },
+          "passed": false,
+          "score": 0.0
+        },
+        {
+          "test": "Title Bounds Check",
+          "details": {
+            "total_titles": 8,
+            "too_large_count": "1",
+            "too_small_count": "0",
+            "median_annual": "3,163,698,665",
+            "max_annual": "241,489,098,167",
+            "min_annual": "1,791,317,956"
+          },
+          "passed": "True",
+          "score": 93.75
+        },
+        {
+          "test": "Seasonal Pattern Check",
+          "passed": true,
+          "score": 75,
+          "details": {
+            "note": "No date column for seasonal analysis"
+          }
+        },
+        {
+          "test": "Ratio Stability Check",
+          "details": {
+            "levels_checked": 3,
+            "stability_score": "1.00"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Zero/Null Integrity Check",
+          "details": {
+            "issues_found": 0,
+            "issues": [
+              "None"
+            ]
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Outlier Detection",
+          "passed": true,
+          "score": 80,
+          "details": {
+            "note": "Insufficient data for outlier analysis"
+          }
+        },
+        {
+          "test": "Cross-Validation Check",
+          "details": {
+            "benchmarks_checked": 4,
+            "benchmarks_valid": 0,
+            "results": {
+              "Stranger Things": "FAIL (nan vs 15,000,000,000-30,000,000,000)",
+              "Bluey": "FAIL (nan vs 30,000,000,000-60,000,000,000)",
+              "Grey's Anatomy": "FAIL (4,024,274,231 vs 40,000,000,000-55,000,000,000)",
+              "Squid Game": "FAIL (nan vs 15,000,000,000-25,000,000,000)"
+            }
+          },
+          "passed": false,
+          "score": 0.0
+        }
+      ],
+      "file": "extrapolated_Nielsen_Streaming_Views_Extrapolation_Dec15-21_2025.csv"
+    },
+    {
+      "timestamp": "2026-01-31T17:24:47.451521",
+      "version": "1.0",
+      "total_tests": 10,
+      "tests_passed": 9,
+      "overall_score": 90.04,
+      "grade": "A",
+      "test_results": [
+        {
+          "test": "Multiplier Range Check",
+          "details": {
+            "checks_performed": 3,
+            "avg_in_range_pct": "51.1%",
+            "multipliers": {
+              "weekly_to_monthly": "3.36x (14.5% in range)",
+              "monthly_to_quarterly": "2.93x (93.9% in range)",
+              "weekly_to_annual": "38.91x (44.8% in range)"
+            }
+          },
+          "passed": "False",
+          "score": 51.08668182966895
+        },
+        {
+          "test": "Sum Consistency Check",
+          "details": {
+            "quarterly_monthly_ratio": "2.93x",
+            "annual_half_year_ratio": "1.92x"
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Confidence Decay Check",
+          "details": {
+            "avg_confidence": "0.533",
+            "min_confidence": "0.406",
+            "max_confidence": "0.614",
+            "unique_values": 25,
+            "in_valid_range": "100.0%"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Platform Bounds Check",
+          "details": {
+            "total_annual_views": "542,730,683,049",
+            "expected_range": "400,000,000,000 - 1,500,000,000,000",
+            "status": "WITHIN BOUNDS"
+          },
+          "passed": "True",
+          "score": 100
+        },
+        {
+          "test": "Title Bounds Check",
+          "details": {
+            "total_titles": 2638,
+            "too_large_count": "0",
+            "too_small_count": "0",
+            "median_annual": "157,212,636",
+            "max_annual": "1,430,017,591",
+            "min_annual": "24,375,028"
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Seasonal Pattern Check",
+          "details": {
+            "ratio_variance": "37.7976",
+            "ratio_range": "21.98 - 104.41",
+            "seasonal_variation_detected": "True"
+          },
+          "passed": "True",
+          "score": 85
+        },
+        {
+          "test": "Ratio Stability Check",
+          "details": {
+            "levels_checked": 3,
+            "stability_score": "1.00"
+          },
+          "passed": "True",
+          "score": 100.0
+        },
+        {
+          "test": "Zero/Null Integrity Check",
+          "details": {
+            "issues_found": 0,
+            "issues": [
+              "None"
+            ]
+          },
+          "passed": true,
+          "score": 100
+        },
+        {
+          "test": "Outlier Detection",
+          "details": {
+            "total_values": 2638,
+            "outliers_low": "0",
+            "outliers_high": "75",
+            "outlier_pct": "2.84%",
+            "iqr_bounds": "-374,238,289 - 708,039,829"
+          },
+          "passed": "True",
+          "score": 94.31387414708112
+        },
+        {
+          "test": "Cross-Validation Check",
+          "passed": true,
+          "score": 70,
+          "details": {
+            "note": "No benchmark titles found in dataset"
+          }
+        }
+      ],
+      "file": "extrapolated_Seven_days_May_2024.csv"
+    }
+  ]
+}

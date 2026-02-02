@@ -1,0 +1,190 @@
+{
+  "metadata": {
+    "timestamp": "2026-01-31T20:23:21.528648",
+    "database": "C:\\Users\\RoyT6\\Downloads\\BFD_VIEWS_V28.001.parquet",
+    "version": "V28.001",
+    "rows": 560230,
+    "columns": 191,
+    "size_mb": 81.17,
+    "checksum": "ae729a32553a04be172b15cea5be73c614fc7fe4f23ff72140b180a059c4b5bd",
+    "version_comparison": {
+      "previous_version": "V28.000",
+      "row_change": 358,
+      "column_change": 3,
+      "size_change_mb": 0.11,
+      "size_change_pct": 0.14
+    }
+  },
+  "tests": [
+    {
+      "name": "Required Columns",
+      "passed": true,
+      "score": 100.0,
+      "status": "PASS",
+      "details": {
+        "missing": [],
+        "total": 5
+      }
+    },
+    {
+      "name": "Views Columns Present",
+      "passed": true,
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "count": 168
+      }
+    },
+    {
+      "name": "Temporal Structure (H/Q)",
+      "passed": false,
+      "score": 100,
+      "status": "FAIL",
+      "details": {
+        "half_year_cols": 8,
+        "quarter_cols": 16
+      }
+    },
+    {
+      "name": "Country Breakdown",
+      "passed": true,
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "count": 120
+      }
+    },
+    {
+      "name": "fc_uid Format",
+      "passed": "True",
+      "score": 99.82,
+      "status": "PASS",
+      "details": {
+        "valid_pct": 99.82,
+        "sample_size": 560230
+      }
+    },
+    {
+      "name": "fc_uid Uniqueness",
+      "passed": "False",
+      "score": 99.99,
+      "status": "FAIL",
+      "details": {
+        "duplicates": 35
+      }
+    },
+    {
+      "name": "IMDB ID Format",
+      "passed": "True",
+      "score": 99.88,
+      "status": "PASS",
+      "details": {
+        "valid_pct": 99.88
+      }
+    },
+    {
+      "name": "Title Type Values",
+      "passed": true,
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "found": [
+          "tv_season",
+          "tv_show",
+          "film",
+          "episode",
+          "movie",
+          "tvSeries"
+        ],
+        "invalid": []
+      }
+    },
+    {
+      "name": "P0: TV Season Granularity",
+      "passed": "True",
+      "score": 100.0,
+      "status": "PASS",
+      "details": {
+        "tv_rows": 225587,
+        "with_season_suffix": 225581
+      }
+    },
+    {
+      "name": "P0: Pre-Premiere Views",
+      "passed": "False",
+      "score": 0,
+      "status": "FAIL",
+      "details": {
+        "films_2025_plus": 4277,
+        "violations": 23591
+      }
+    },
+    {
+      "name": "Row Count",
+      "passed": true,
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "rows": 560230,
+        "minimum": 100000
+      }
+    },
+    {
+      "name": "Views Data Population",
+      "passed": "True",
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "non_null_cells": 5597760,
+        "sample_cells": 5602300
+      }
+    },
+    {
+      "name": "No All-Null Columns",
+      "passed": false,
+      "score": 0,
+      "status": "FAIL",
+      "details": {
+        "all_null_columns": 60
+      }
+    },
+    {
+      "name": "Correct Data Types",
+      "passed": false,
+      "score": 50,
+      "status": "FAIL",
+      "details": {
+        "numeric_as_object": 5
+      }
+    },
+    {
+      "name": "Version: Rows Not Lost",
+      "passed": true,
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "previous": 559872,
+        "current": 560230,
+        "change": 358
+      }
+    },
+    {
+      "name": "Version: Size Change Reasonable",
+      "passed": true,
+      "score": 100,
+      "status": "PASS",
+      "details": {
+        "previous_mb": 81.1,
+        "current_mb": 81.2,
+        "change_pct": 0.1
+      }
+    }
+  ],
+  "summary": {
+    "passed": 11,
+    "failed": 5,
+    "total": 16,
+    "overall_score": 84.36,
+    "status": "NEEDS REVIEW"
+  }
+}

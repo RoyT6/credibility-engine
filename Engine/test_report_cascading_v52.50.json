@@ -1,0 +1,742 @@
+{
+  "timestamp": "2026-01-31T17:19:29.061749",
+  "engine_version": "v52.50",
+  "source": "Cascading Weighting Schema Netflix v52.50",
+  "databases": {
+    "tv": {
+      "rows": 63332,
+      "columns": 126
+    },
+    "films": {
+      "rows": 100778,
+      "columns": 138
+    }
+  },
+  "test_results": {
+    "tv": {
+      "schema": {
+        "tests": [
+          {
+            "name": "Required Columns Present",
+            "passed": true,
+            "score": 100.0,
+            "details": {
+              "required": [
+                "fc_uid",
+                "imdb_id",
+                "title",
+                "title_type",
+                "streaming_platform",
+                "first_air_date",
+                "season_number"
+              ],
+              "missing": []
+            }
+          },
+          {
+            "name": "Half-Year Columns",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "found": 6,
+              "expected": 6
+            }
+          },
+          {
+            "name": "Quarterly Columns",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "found": 12,
+              "expected": 12
+            }
+          },
+          {
+            "name": "Monthly Columns",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "found": 36,
+              "expected": 36
+            }
+          }
+        ],
+        "passed": 4,
+        "failed": 0,
+        "warnings": 0
+      },
+      "identification": {
+        "tests": [
+          {
+            "name": "fc_uid Format",
+            "passed": "True",
+            "score": 99.55637843485913,
+            "details": {
+              "valid_pct": 99.56,
+              "sample_size": 54551
+            }
+          },
+          {
+            "name": "IMDB ID Format",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "valid_pct": 100.0
+            }
+          },
+          {
+            "name": "Title Type Validation",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "types_found": [
+                "tv_show"
+              ],
+              "expected": [
+                "tv_show"
+              ]
+            }
+          },
+          {
+            "name": "Streaming Platform",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "platforms": [
+                "Netflix"
+              ]
+            }
+          }
+        ],
+        "passed": 4,
+        "failed": 0,
+        "warnings": 0
+      },
+      "temporal": {
+        "tests": [
+          {
+            "name": "H1_2023 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 303299988.0,
+              "quarter_sum": 303299988.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H2_2023 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 897199960.0,
+              "quarter_sum": 897199960.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H1_2024 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 1517299962.0,
+              "quarter_sum": 1517299962.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H2_2024 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 1694799933.0,
+              "quarter_sum": 1694799933.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H1_2025 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 2078599946.0,
+              "quarter_sum": 2078599946.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H2_2025 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 2763899968.0,
+              "quarter_sum": 2763899968.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q1_2023 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 149739204.0756,
+              "month_sum": 149739204.0756,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q2_2023 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999999,
+            "details": {
+              "quarter": 153560783.9244,
+              "month_sum": 153560783.92439997,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q3_2023 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 437026100.51600003,
+              "month_sum": 437026100.51600003,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q4_2023 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999997,
+            "details": {
+              "quarter": 460173859.48399997,
+              "month_sum": 460173859.4840001,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q1_2024 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999999,
+            "details": {
+              "quarter": 747421961.2812,
+              "month_sum": 747421961.2811999,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q2_2024 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999999,
+            "details": {
+              "quarter": 769878000.7188,
+              "month_sum": 769878000.7188001,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q3_2024 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 819944207.5854001,
+              "month_sum": 819944207.5854001,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q4_2024 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999997,
+            "details": {
+              "quarter": 874855725.4145999,
+              "month_sum": 874855725.4146001,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q1_2025 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999999,
+            "details": {
+              "quarter": 1024957633.3726,
+              "month_sum": 1024957633.3725998,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q2_2025 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1053642312.6274,
+              "month_sum": 1053642312.6274,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q3_2025 = Month Sum",
+            "passed": "True",
+            "score": 99.99999999999999,
+            "details": {
+              "quarter": 1338556754.5024,
+              "month_sum": 1338556754.5024002,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q4_2025 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1425343213.4976,
+              "month_sum": 1425343213.4976,
+              "error_pct": 0.0
+            }
+          }
+        ],
+        "passed": 18,
+        "failed": 0,
+        "warnings": 0
+      },
+      "weighting": {
+        "tests": [
+          {
+            "name": "H2_2025 to Q3/Q4 Split",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "q3_actual": 0.4843,
+              "q3_expected": 0.4843,
+              "q4_actual": 0.5157,
+              "q4_expected": 0.5157
+            }
+          },
+          {
+            "name": "Q4_2025 Monthly Weights",
+            "passed": "True",
+            "score": 100,
+            "details": {
+              "oct_actual": 27.4,
+              "oct_expected": 29.0,
+              "nov_actual": 34.3,
+              "nov_expected": 33.5,
+              "dec_actual": 38.4,
+              "dec_expected": 37.5
+            }
+          }
+        ],
+        "passed": 2,
+        "failed": 0,
+        "warnings": 0
+      },
+      "first_air_date": {
+        "tests": [
+          {
+            "name": "Sep 2025 Pre-Release Nulls",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "sep_releases": 11,
+              "jul_nulls": 11,
+              "aug_nulls": 11,
+              "sep_populated": 11
+            }
+          },
+          {
+            "name": "Dec 2025 Pre-Release Nulls",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "dec_releases": 5,
+              "oct_nulls": 5,
+              "nov_nulls": 5,
+              "dec_populated": 5
+            }
+          }
+        ],
+        "passed": 2,
+        "failed": 0,
+        "warnings": 0
+      },
+      "p0_season": {
+        "tests": [
+          {
+            "name": "TV fc_uid Season Suffix",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "with_suffix": 54551,
+              "total": 54551
+            }
+          },
+          {
+            "name": "TV Season Number Coverage",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "with_season": 63332,
+              "total": 63332
+            }
+          }
+        ],
+        "passed": 2,
+        "failed": 0,
+        "warnings": 0
+      }
+    },
+    "films": {
+      "schema": {
+        "tests": [
+          {
+            "name": "Required Columns Present",
+            "passed": true,
+            "score": 100.0,
+            "details": {
+              "required": [
+                "fc_uid",
+                "imdb_id",
+                "title",
+                "title_type",
+                "streaming_platform",
+                "first_air_date"
+              ],
+              "missing": []
+            }
+          },
+          {
+            "name": "Half-Year Columns",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "found": 6,
+              "expected": 6
+            }
+          },
+          {
+            "name": "Quarterly Columns",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "found": 12,
+              "expected": 12
+            }
+          },
+          {
+            "name": "Monthly Columns",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "found": 36,
+              "expected": 36
+            }
+          }
+        ],
+        "passed": 4,
+        "failed": 0,
+        "warnings": 0
+      },
+      "identification": {
+        "tests": [
+          {
+            "name": "fc_uid Format",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "valid_pct": 100.0,
+              "sample_size": 90401
+            }
+          },
+          {
+            "name": "IMDB ID Format",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "valid_pct": 100.0
+            }
+          },
+          {
+            "name": "Title Type Validation",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "types_found": [
+                "film"
+              ],
+              "expected": [
+                "film"
+              ]
+            }
+          },
+          {
+            "name": "Streaming Platform",
+            "passed": true,
+            "score": 100,
+            "details": {
+              "platforms": [
+                "Netflix"
+              ]
+            }
+          }
+        ],
+        "passed": 4,
+        "failed": 0,
+        "warnings": 0
+      },
+      "temporal": {
+        "tests": [
+          {
+            "name": "H1_2023 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 565300000.0,
+              "quarter_sum": 565300000.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H2_2023 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 1840600000.0,
+              "quarter_sum": 1840600000.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H1_2024 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 2840500000.0,
+              "quarter_sum": 2840500000.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H2_2024 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 2501000000.0,
+              "quarter_sum": 2501000000.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H1_2025 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 2604100000.0,
+              "quarter_sum": 2604100000.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "H2_2025 = Q Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "half_year": 2303900000.0,
+              "quarter_sum": 2303900000.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q1_2023 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 279088610.0,
+              "month_sum": 279088610.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q2_2023 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 286211390.0,
+              "month_sum": 286211390.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q3_2023 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 896556260.0,
+              "month_sum": 896556260.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q4_2023 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 944043740.0,
+              "month_sum": 944043740.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q1_2024 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1399230300.0,
+              "month_sum": 1399230300.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q2_2024 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1441269700.0,
+              "month_sum": 1441269700.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q3_2024 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1209983800.0,
+              "month_sum": 1209983800.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q4_2024 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1291016200.0,
+              "month_sum": 1291016200.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q1_2025 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1284081710.0,
+              "month_sum": 1284081710.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q2_2025 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1320018290.0,
+              "month_sum": 1320018290.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q3_2025 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1115778770.0,
+              "month_sum": 1115778770.0,
+              "error_pct": 0.0
+            }
+          },
+          {
+            "name": "Q4_2025 = Month Sum",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "quarter": 1188121230.0,
+              "month_sum": 1188121230.0,
+              "error_pct": 0.0
+            }
+          }
+        ],
+        "passed": 18,
+        "failed": 0,
+        "warnings": 0
+      },
+      "weighting": {
+        "tests": [
+          {
+            "name": "H2_2025 to Q3/Q4 Split",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "q3_actual": 0.4843,
+              "q3_expected": 0.4843,
+              "q4_actual": 0.5157,
+              "q4_expected": 0.5157
+            }
+          },
+          {
+            "name": "Q4_2025 Monthly Weights",
+            "passed": "True",
+            "score": 100,
+            "details": {
+              "oct_actual": 24.5,
+              "oct_expected": 29.0,
+              "nov_actual": 33.8,
+              "nov_expected": 33.5,
+              "dec_actual": 41.7,
+              "dec_expected": 37.5
+            }
+          }
+        ],
+        "passed": 2,
+        "failed": 0,
+        "warnings": 0
+      },
+      "first_air_date": {
+        "tests": [
+          {
+            "name": "Sep 2025 Pre-Release Nulls",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "sep_releases": 12,
+              "jul_nulls": 12,
+              "aug_nulls": 12,
+              "sep_populated": 12
+            }
+          },
+          {
+            "name": "Dec 2025 Pre-Release Nulls",
+            "passed": "True",
+            "score": 100.0,
+            "details": {
+              "dec_releases": 7,
+              "oct_nulls": 7,
+              "nov_nulls": 7,
+              "dec_populated": 7
+            }
+          }
+        ],
+        "passed": 2,
+        "failed": 0,
+        "warnings": 0
+      }
+    }
+  },
+  "summary": {
+    "passed": 62,
+    "failed": 0,
+    "warnings": 0,
+    "overall_score": 99.99,
+    "status": "v52.50 COMPLIANT"
+  }
+}

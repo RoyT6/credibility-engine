@@ -1,0 +1,85 @@
+{
+  "timestamp": "2026-01-30T17:55:33.094035",
+  "input_file": "C:\\Users\\RoyT6\\Downloads\\BFD_VIEWS_V27.75.parquet",
+  "output_file": "C:\\Users\\RoyT6\\Downloads\\BFD_VIEWS_V27.76.parquet",
+  "corrections": [
+    {
+      "premiere_year": 2020,
+      "titles": 10822,
+      "cells_nulled": 779184,
+      "years_cleared": [
+        2019
+      ]
+    },
+    {
+      "premiere_year": 2021,
+      "titles": 10452,
+      "cells_nulled": 1505088,
+      "years_cleared": [
+        2019,
+        2020
+      ]
+    },
+    {
+      "premiere_year": 2022,
+      "titles": 12184,
+      "cells_nulled": 3289680,
+      "years_cleared": [
+        2019,
+        2020,
+        2021
+      ]
+    },
+    {
+      "premiere_year": 2023,
+      "titles": 13431,
+      "cells_nulled": 5318676,
+      "years_cleared": [
+        2019,
+        2020,
+        2021,
+        2022
+      ]
+    },
+    {
+      "premiere_year": 2024,
+      "titles": 6467,
+      "cells_nulled": 3789662,
+      "years_cleared": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ]
+    },
+    {
+      "premiere_year": 2025,
+      "titles": 4061,
+      "cells_nulled": 3151336,
+      "years_cleared": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ]
+    },
+    {
+      "premiere_year": 2026,
+      "titles": 74,
+      "cells_nulled": 71484,
+      "years_cleared": [
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024,
+        2025
+      ]
+    }
+  ],
+  "total_cells_nulled": 17905110
+}

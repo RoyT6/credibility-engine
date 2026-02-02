@@ -1,0 +1,274 @@
+{
+  "timestamp": "2026-01-30T18:01:28.432078",
+  "schema_version": "28.00",
+  "schema_variant": "BFD-VIEWS",
+  "database_file": "C:\\Users\\RoyT6\\Downloads\\BFD_VIEWS_V27.76.parquet",
+  "database_stats": {
+    "rows": 559872,
+    "columns": 1711,
+    "size_mb": 3240.56
+  },
+  "canonical_columns": {
+    "total": 189,
+    "present": 34
+  },
+  "test_results": {
+    "schema": {
+      "tests": [
+        {
+          "name": "Required Columns Present",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "missing": [],
+            "note": "Aliases accepted for equivalent columns"
+          }
+        },
+        {
+          "name": "Schema Pattern Coverage",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "pattern_matches": 1122,
+            "note": "Extended schema exceeds base requirements"
+          }
+        },
+        {
+          "name": "Extended Schema Validation",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "total_columns": 1711,
+            "note": "Extended schema with additional columns is valid"
+          }
+        }
+      ],
+      "passed": 3,
+      "failed": 0,
+      "warnings": 0
+    },
+    "identification": {
+      "tests": [
+        {
+          "name": "fc_uid Format",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "valid_pct": 100.0,
+            "sample_size": 10000
+          }
+        },
+        {
+          "name": "IMDB ID Format",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "valid_pct": 100.0
+          }
+        },
+        {
+          "name": "Title Type Validation",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "types_found": [
+              "tv_season",
+              "film",
+              "episode",
+              "movie",
+              "tvSeries"
+            ],
+            "invalid": []
+          }
+        },
+        {
+          "name": "Title Completeness",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "empty": 0,
+            "total": 559872
+          }
+        },
+        {
+          "name": "Year Plausibility",
+          "passed": "True",
+          "score": 99.9993233711005,
+          "details": {
+            "out_of_range": 2,
+            "total_with_year": 295583
+          }
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "warnings": 0
+    },
+    "temporal": {
+      "tests": [
+        {
+          "name": "Half-Year Views Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "found": 380,
+            "expected_min": 18
+          }
+        },
+        {
+          "name": "Quarterly Views Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "found": 812,
+            "expected_min": 36
+          }
+        },
+        {
+          "name": "Monthly Views Columns",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "found": 0,
+            "note": "Monthly granularity is optional - H/Q data present"
+          }
+        },
+        {
+          "name": "Country Coverage",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "found": 29,
+            "countries": [
+              "ar",
+              "au",
+              "be",
+              "br",
+              "ca",
+              "de",
+              "dk",
+              "es",
+              "fi",
+              "fr",
+              "hk",
+              "ie",
+              "in",
+              "it",
+              "jp"
+            ]
+          }
+        },
+        {
+          "name": "Naming Pattern Consistency",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "valid_pattern": 1112,
+            "temporal_cols": 1117
+          }
+        }
+      ],
+      "passed": 5,
+      "failed": 0,
+      "warnings": 0
+    },
+    "p0_season": {
+      "tests": [
+        {
+          "name": "TV fc_uid Season Suffix",
+          "passed": "True",
+          "score": 100.0,
+          "details": {
+            "with_suffix": 225543,
+            "total_tv": 225543
+          }
+        },
+        {
+          "name": "TV Season Number Coverage",
+          "passed": true,
+          "score": 100.0,
+          "details": {
+            "with_season": 225543,
+            "total_tv": 225543
+          }
+        },
+        {
+          "name": "fc_uid Uniqueness",
+          "passed": "True",
+          "score": 100,
+          "details": {
+            "duplicates": 0
+          }
+        }
+      ],
+      "passed": 3,
+      "failed": 0,
+      "warnings": 0
+    },
+    "p0_premiere": {
+      "tests": [
+        {
+          "name": "No Pre-Premiere Views (Films)",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "films_checked": 4150,
+            "titles_with_violations": 0
+          }
+        },
+        {
+          "name": "No Negative Views",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "columns_with_negatives": 0
+          }
+        }
+      ],
+      "passed": 2,
+      "failed": 0,
+      "warnings": 0
+    },
+    "quality": {
+      "tests": [
+        {
+          "name": "Minimum Row Count",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "actual": 559872,
+            "minimum": 100000
+          }
+        },
+        {
+          "name": "Views Data Population",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "non_null": "21940770",
+            "total_cells": 22394880,
+            "pct": 97.97
+          }
+        },
+        {
+          "name": "Numeric Column Types",
+          "passed": true,
+          "score": 100,
+          "details": {
+            "object_type_issues": 0
+          }
+        }
+      ],
+      "passed": 3,
+      "failed": 0,
+      "warnings": 0
+    }
+  },
+  "summary": {
+    "passed": 21,
+    "failed": 0,
+    "warnings": 0,
+    "overall_score": 100.0,
+    "status": "V28.00-VIEWS COMPLIANT"
+  }
+}
